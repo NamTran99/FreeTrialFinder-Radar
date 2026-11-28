@@ -20185,5 +20185,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-28T14:59:00+00:00",
     "first_alerted_at": "2026-11-28T17:52:28.174096+00:00"
+  },
+  "23dbf0f71060e7e3": {
+    "title": "Show HN: We audited 32 open-source apps; 26 pay for LLM tokens they don't need",
+    "url": "https://lmwarden.com/leanprompt/audits/",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-28T22:36:44+00:00",
+    "first_alerted_at": "2026-11-28T23:06:33.962645+00:00"
+  },
+  "cac13bce90f1ba7b": {
+    "title": "Anthropic Opens Rare Disease Research Grants: $50K in Claude Credits, Two Tracks - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMEhIdk1mTFBMbEVmNXhNWG80UnkxT2xDUkwwREZpdFJnZEYwZ0pvcjhxNzhITGRJMWhxUERoLUo1X2l0RWF0Y2ZjNWdVQmd5aVFYUTB0OFMyZEFUVXdGSkluR3FXcDczLUdhNWQzdkozUnVSU0RnWmhKY2hWZFozVzdn?oc=5",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-07-21T07:00:00+00:00",
+    "first_alerted_at": "2026-11-28T23:06:35.052744+00:00"
   }
 }
