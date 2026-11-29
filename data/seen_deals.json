@@ -20212,5 +20212,14 @@
     "confidence": "DIRECT_IDE",
     "discovered_at": "2026-11-29T05:27:07+00:00",
     "first_alerted_at": "2026-11-29T12:47:17.329427+00:00"
+  },
+  "6520bb23f4e8f85a": {
+    "title": "Show HN: Flat fee inference limited by speed, not tokens",
+    "url": "https://wideband.dev/app?promo=HACKERNEWS",
+    "provider": "Anthropic",
+    "score": 80,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-11-29T18:35:17+00:00",
+    "first_alerted_at": "2026-11-29T21:02:26.462779+00:00"
   }
 }
