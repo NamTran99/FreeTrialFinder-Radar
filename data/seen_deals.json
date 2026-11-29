@@ -20203,5 +20203,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-07-21T07:00:00+00:00",
     "first_alerted_at": "2026-11-28T23:06:35.052744+00:00"
+  },
+  "82d3cf989fd0bce6": {
+    "title": "Show HN: Appstore for your AI (that also checks for malware)",
+    "url": "https://calyban.com/",
+    "provider": "Anthropic",
+    "score": 100,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-11-29T05:27:07+00:00",
+    "first_alerted_at": "2026-11-29T12:47:17.329427+00:00"
   }
 }
