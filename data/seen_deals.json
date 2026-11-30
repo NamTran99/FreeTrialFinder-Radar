@@ -20221,5 +20221,14 @@
     "confidence": "DIRECT_IDE",
     "discovered_at": "2026-11-29T18:35:17+00:00",
     "first_alerted_at": "2026-11-29T21:02:26.462779+00:00"
+  },
+  "a3628e85f6825380": {
+    "title": "OpenAI Offers API Credits with Its $100, $200, and $500 Subscriptions - Brief IA",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWkwenoxSFhJb01vaVZMaWdNRFR0a3ZPWkhRMUthcExDOTNXUGJQdnBtREZkTkxsa2ljMGlCZEFzdllEUXJ1Z05UaVRtYVBVaTZUNEVpVzRzNUxNRUhHTkRHbHB1R015aUpiUjA1SllzTXlQbjREdVFXazVVOXZHWUFLOU9FU0Z1TFplaUx4YmxUVVMzSG1veVB4VnB5bjA?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-11-30T02:48:24.709846+00:00"
   }
 }
