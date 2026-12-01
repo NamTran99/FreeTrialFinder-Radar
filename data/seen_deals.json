@@ -20230,5 +20230,50 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-10-29T07:00:00+00:00",
     "first_alerted_at": "2026-11-30T02:48:24.709846+00:00"
+  },
+  "9bd937451dfe8896": {
+    "title": "Show HN: Fronset – The cheapest LLM that's good enough for a pipeline step",
+    "url": "https://news.ycombinator.com/item?id=50701847",
+    "provider": "Anthropic",
+    "score": 95,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-11-30T16:22:52+00:00",
+    "first_alerted_at": "2026-12-01T03:23:05.734608+00:00"
+  },
+  "fd307a2468b39c34": {
+    "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+    "url": "https://news.ycombinator.com/item?id=50704470",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-11-30T19:11:06+00:00",
+    "first_alerted_at": "2026-12-01T03:23:06.698564+00:00"
+  },
+  "1773ed278124f99b": {
+    "title": "Show HN: Secure email infra for AI agents",
+    "url": "https://blueping.dev/",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-30T17:20:56+00:00",
+    "first_alerted_at": "2026-12-01T03:23:07.659700+00:00"
+  },
+  "591b891ff4f942ab": {
+    "title": "Show HN: I built a shared drive that runs web apps",
+    "url": "https://www.usefolio.ai",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-30T14:38:30+00:00",
+    "first_alerted_at": "2026-12-01T03:23:08.630067+00:00"
+  },
+  "5daa01e5e4595756": {
+    "title": "Lenovo Starts Preinstalling ChatGPT on Windows 11 Business Laptops With Up to $100 in OpenAI Credits - WinCentral",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWl1UldTbGxFSkgwcXpWLTJtQ0hvd1JTeUp4bkNmcERNYmpQRnNEME1YX0Y5Qml2b05ZVDAzYldyM2ZqZVdGMHA1Z1pmZlY1VmxIRHh0QW9TeEkxQ2RvdnA5YjVCN2FqcGs5aU41WkppVHRhTWtudzRrWDFpNkRPY253c2dKQ2J6SFBWZzRBRFF6S1FMUFlCaQ?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-29T07:18:26+00:00",
+    "first_alerted_at": "2026-12-01T03:23:09.603758+00:00"
   }
 }
