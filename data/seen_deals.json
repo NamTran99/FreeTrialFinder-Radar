@@ -20275,5 +20275,50 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-29T07:18:26+00:00",
     "first_alerted_at": "2026-12-01T03:23:09.603758+00:00"
+  },
+  "26839cfe0d9104d8": {
+    "title": "Show HN: GitDB – Git service for agents with 65% of token saving",
+    "url": "https://gitdb.net",
+    "provider": "Anthropic",
+    "score": 100,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-01T20:55:52+00:00",
+    "first_alerted_at": "2026-12-01T21:42:23.109015+00:00"
+  },
+  "c2faeebd0c3bf36f": {
+    "title": "Show HN: DevProjex – MCP code search for agents, 40% fewer tokens than Repomix",
+    "url": "https://github.com/Avazbek22/DevProjex",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-01T21:06:09+00:00",
+    "first_alerted_at": "2026-12-01T21:42:24.105034+00:00"
+  },
+  "e4aaeb1db674f147": {
+    "title": "Show HN: A transparent view of Claude Code tooling and cost",
+    "url": "https://github.com/getsupertab/claude-marketplace/blob/main/plugins/tokentab/README.md",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-01T15:12:32+00:00",
+    "first_alerted_at": "2026-12-01T21:42:25.105406+00:00"
+  },
+  "fc3947459cea2add": {
+    "title": "Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod",
+    "url": "https://pypi.org/project/llm-security-pipeline/",
+    "provider": "General AI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-01T21:00:39+00:00",
+    "first_alerted_at": "2026-12-01T21:42:26.113861+00:00"
+  },
+  "38de431e9eff52d1": {
+    "title": "OpenAI adds cyber-defense credits and joint engineering to its AWS partnership - Superpower Daily",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2ZweFV6UUZoQi1tS0FBeDA4TDR2MjRCeFZtV0pFWEdMbnFiRlVDcGNvV1lBd2R4Z2pxTG1hVVo5YklSZnE1dEZqYkJCcng5WG5pVHpkLUFMRExXRTJ1a21yU0NxcnJZUC10WHJ4c0MwTmpyekc2R2ZMbF95SXQ2YUZwSnRrS19aRy16azdINEpTN2xWT0VlekJIa2E5MENQYTEtTkNBcHloZ2h1RUpmYTNR?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-01T17:12:04+00:00",
+    "first_alerted_at": "2026-12-01T21:42:27.117215+00:00"
   }
 }
