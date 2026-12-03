@@ -20356,5 +20356,50 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-02T07:13:16+00:00",
     "first_alerted_at": "2026-12-02T17:08:09.113376+00:00"
+  },
+  "37163d75f20c064e": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/xingchen-agi-xing4.0-29b-a4b/\" target=\"_blank\" rel=\"noopener\">XingChen: Xing4.0 29B A4B free</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/xingchen-agi-xing4.0-29b-a4b/\"",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-03T18:57:17.064150+00:00",
+    "first_alerted_at": "2026-12-03T18:57:23.104455+00:00"
+  },
+  "c851f3d29c3e65fb": {
+    "title": "Eligible ChatGPT Pro and Business subscribers can claim up to $500 a month in API credits - Digg",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1tRV8zY1ZobnZodUxuampzSnRRV3NfSUFzd0N1WU9BemRhSWh1ZjRONlIwUWpRM1U3VzMybTFRaUhZQQ?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-28T07:00:00+00:00",
+    "first_alerted_at": "2026-12-03T18:57:24.193091+00:00"
+  },
+  "6604620c02a8fbbf": {
+    "title": "Is OpenAI Giving Away Free Money? Claim Up to $500 Monthly OpenAI API Credits Now - eu.36kr.com",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwc1R2cmpXY3luN2Jac2FBZE4wLUFvTmVtcFNBbnhJYjJXOTFYM2czaWhMUzZQRHJkVnptdk9JRlVndFVjczN2TFlFRXAwQ3pOcUY0?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-12-03T18:57:25.418337+00:00"
+  },
+  "dec9d2115e26b71f": {
+    "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+    "url": "https://depthfield.photo/",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-03T15:43:07+00:00",
+    "first_alerted_at": "2026-12-03T18:57:26.488707+00:00"
+  },
+  "2e9a6f3fc7e81026": {
+    "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+    "url": "https://pumpup.com",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T18:12:40+00:00",
+    "first_alerted_at": "2026-12-03T18:57:27.561649+00:00"
   }
 }
