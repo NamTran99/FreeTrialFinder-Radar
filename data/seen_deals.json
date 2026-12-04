@@ -20401,5 +20401,50 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-02T18:12:40+00:00",
     "first_alerted_at": "2026-12-03T18:57:27.561649+00:00"
+  },
+  "ec250a3daab05a6a": {
+    "title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+    "url": "https://visualci.com",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T06:59:19+00:00",
+    "first_alerted_at": "2026-12-04T09:51:37.697538+00:00"
+  },
+  "279a2d2c4482377a": {
+    "title": "Groq Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-20b-2/\"",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-04T09:51:30.021908+00:00",
+    "first_alerted_at": "2026-12-04T09:51:38.839637+00:00"
+  },
+  "873c6a9a6d8f2b26": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/\"",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-04T09:51:30.021945+00:00",
+    "first_alerted_at": "2026-12-04T09:51:39.919043+00:00"
+  },
+  "038a3909a2a1954c": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-04T09:51:30.021345+00:00",
+    "first_alerted_at": "2026-12-04T09:51:41.044267+00:00"
+  },
+  "147427f7d320dadc": {
+    "title": "OpenAI, Amazon Expand AI Partnership With Cyber Models and $25 Million in AWS Credits: Greg Brockman Hails Faster Growth on Bedrock Than Any Other Provider - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMURMaFc3cWViOExvcko4c1hfS2dQTzJnajJvdWs4TWlKenlVbEJyMmxvRDctZV9RWDBMYjdBZHNLb3doMGowMTR6cXI4RG5JbVhHQ1JtVzFNV3JCMzdmZlk2S2xQbFVRUUM3V1c0NXRocHpob09qdHJfcVFQdUh0cmxWV1FDTlBhLWdwaDBTMGJ3RHp6VnZpcjRFelpfMWtN?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-03T18:30:08+00:00",
+    "first_alerted_at": "2026-12-04T09:51:42.150150+00:00"
   }
 }
