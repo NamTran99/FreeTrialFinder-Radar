@@ -20473,5 +20473,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-28T23:26:21+00:00",
     "first_alerted_at": "2026-12-05T01:28:08.710075+00:00"
+  },
+  "dfbcd234e2033fed": {
+    "title": "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+    "url": "https://gitvolt.com/",
+    "provider": "Anthropic",
+    "score": 100,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-05T08:17:20+00:00",
+    "first_alerted_at": "2026-12-05T09:31:06.513910+00:00"
   }
 }
