@@ -20446,5 +20446,32 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-03T18:30:08+00:00",
     "first_alerted_at": "2026-12-04T09:51:42.150150+00:00"
+  },
+  "667759e72bb4fb36": {
+    "title": "OpenRouter Fusion API: Fable-Level AI Guide 2026 - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iWEQ2aEU1N1ZlLW4wMXJ2TWRkREFxa1BKUWFGR0tsZ0Nub2kyLVNsdExhSVNmSnp6TlN0RnQzOGxuVnZUSG82QnhzVEMyd1VON2dyOFlCRHU3WXNBYzFrTHlIdlVSTnp1ZGRjeWp1Vkk3clVVemF0RTZGTQ?oc=5",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-06-13T07:00:00+00:00",
+    "first_alerted_at": "2026-12-05T01:28:06.697957+00:00"
+  },
+  "4e6d7b77d83eaa48": {
+    "title": "OpenRouter Token Prices Fell 83% in 2026 — What It Means - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQenBfTklQeDkzcEZHRXR1T19FeS1qVVp2cEN2YkczR0o5SEN3alhZTTRUZWdNYWw0WVdvVVUxSlk5cGloM1F2bWwyMUIzZFRONUhJQkVLSnk5d3VtMHhlVWhHdTlDRXBjSW9jV0RsbDZZX2wwUVNXUjlVcktHTzRYS2N4NnZHaURpUVRKcGhWU3N3M05IQk5v?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-28T00:00:00+00:00",
+    "first_alerted_at": "2026-12-05T01:28:07.713541+00:00"
+  },
+  "b2b6ff43d63d8913": {
+    "title": "OpenRouter data: token use up 44x in 2026 as spending stalls since October - MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUlOX0ZNTkJpYlNjWUljbmM4VjZFM2V1aEY4SlJLRFRsVVZ0aUl0d3VENEdkYnBLbHBvQzdIMDVUSzdSeC1sek1ldUd0aV9BZTd3SjEyeC1vR0lRNTZEOW9GZUs2NkxNTE9qSldjYkRvTUF4SS1nMnlNbTBlYnFid21NTU94VE93aVZTQlVWTGVzN202R0hsSVRR?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-28T23:26:21+00:00",
+    "first_alerted_at": "2026-12-05T01:28:08.710075+00:00"
   }
 }
