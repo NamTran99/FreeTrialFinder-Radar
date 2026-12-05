@@ -20482,5 +20482,95 @@
     "confidence": "DIRECT_IDE",
     "discovered_at": "2026-12-05T08:17:20+00:00",
     "first_alerted_at": "2026-12-05T09:31:06.513910+00:00"
+  },
+  "1469332763f173fd": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/scaledown-toolcall/\" target=\"_blank\" rel=\"noopener\">ScaleDown: Toolcall free</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/scaledown-toolcall/\"",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.832025+00:00",
+    "first_alerted_at": "2026-12-05T18:31:20.636381+00:00"
+  },
+  "65dbfac0ad91e56b": {
+    "title": "Google Gemini Free API / Developer Tier",
+    "url": "https://go.manifest.build/google-gemini\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828305+00:00",
+    "first_alerted_at": "2026-12-05T18:31:21.842854+00:00"
+  },
+  "bfab340aa3212a75": {
+    "title": "Cloudflare Workers AI Free API / Developer Tier",
+    "url": "https://go.manifest.build/cloudflare-workers-ai\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828186+00:00",
+    "first_alerted_at": "2026-12-05T18:31:23.073257+00:00"
+  },
+  "acc4c3d3c3fdf279": {
+    "title": "Kilo Code Free API / Developer Tier",
+    "url": "https://go.manifest.build/kilo-code\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828270+00:00",
+    "first_alerted_at": "2026-12-05T18:31:24.300875+00:00"
+  },
+  "5a7dfe9cf201ed2b": {
+    "title": "LLM7.io Free API / Developer Tier",
+    "url": "https://go.manifest.build/llm7-io\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828337+00:00",
+    "first_alerted_at": "2026-12-05T18:31:25.483135+00:00"
+  },
+  "2af465f207dbbe07": {
+    "title": "Cohere Free API / Developer Tier",
+    "url": "https://go.manifest.build/cohere\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828398+00:00",
+    "first_alerted_at": "2026-12-05T18:31:26.671032+00:00"
+  },
+  "3ec6b0f93ee1af3b": {
+    "title": "OVHcloud AI Endpoints Free API / Developer Tier",
+    "url": "https://go.manifest.build/ovhcloud-ai-endpoints\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828472+00:00",
+    "first_alerted_at": "2026-12-05T18:31:27.868111+00:00"
+  },
+  "dd6f0a0a537114e6": {
+    "title": "Aion Labs Free API / Developer Tier",
+    "url": "https://go.manifest.build/aion-labs\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828537+00:00",
+    "first_alerted_at": "2026-12-05T18:31:29.072040+00:00"
+  },
+  "c0f0b824dac9c8c6": {
+    "title": "Gonka Broker Free API / Developer Tier",
+    "url": "https://go.manifest.build/gonka-broker\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828566+00:00",
+    "first_alerted_at": "2026-12-05T18:31:30.317367+00:00"
+  },
+  "fade59f41fc5537f": {
+    "title": "SiliconFlow Free API / Developer Tier",
+    "url": "https://go.manifest.build/siliconflow\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-05T18:31:14.828753+00:00",
+    "first_alerted_at": "2026-12-05T18:31:31.560534+00:00"
   }
 }
