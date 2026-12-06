@@ -20608,5 +20608,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2025-11-12T12:19:04+00:00",
     "first_alerted_at": "2026-12-06T00:40:49.174160+00:00"
+  },
+  "f3376f68cf3ca5fe": {
+    "title": "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
+    "url": "https://visualci.com/",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T05:53:03+00:00",
+    "first_alerted_at": "2026-12-06T08:23:01.909148+00:00"
   }
 }
