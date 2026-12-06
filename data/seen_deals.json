@@ -20572,5 +20572,41 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-05T18:31:14.828753+00:00",
     "first_alerted_at": "2026-12-05T18:31:31.560534+00:00"
+  },
+  "6e85da0257f275fd": {
+    "title": "Sakana Startup Program: $1,500 API Credits for Antler Founders - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUWpyc0tHQUZ3YXJOZlpfZjB1YVdSVGVIeDQzXzVaNlZpYVdheG1IVG0yOFBvWGY4bUswQ1RDc1dBNWxGSFp5dmhNcXY0b1p0SjlzQVE3Zzl6dmVQZ2tLNjIzdmZINzBYT2cxOVA1cE1yeGE5eFJWVkNESVFsOV9rMENfb0ZkaVE?oc=5",
+    "provider": "General AI",
+    "score": 80,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-02T00:00:00+00:00",
+    "first_alerted_at": "2026-12-06T00:40:45.573135+00:00"
+  },
+  "05941c96d44fb35e": {
+    "title": "Show HN: LLMWise – Compare, Blend, and Judge LLM Outputs from One API",
+    "url": "https://llmwise.ai/",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-02-20T18:42:10+00:00",
+    "first_alerted_at": "2026-12-06T00:40:46.765210+00:00"
+  },
+  "69d02d2f7d371721": {
+    "title": "Show HN: Sales Agent Benchmark – SWE-Bench for sales AI agents (open source)",
+    "url": "https://sales-agent-benchmarks.fly.dev/benchmark",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-02-09T16:05:55+00:00",
+    "first_alerted_at": "2026-12-06T00:40:47.962274+00:00"
+  },
+  "056af2dda022ba31": {
+    "title": "Show HN: AI Nexus – Multi-model workspace with projects and branching",
+    "url": "https://getainexus.com",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2025-11-12T12:19:04+00:00",
+    "first_alerted_at": "2026-12-06T00:40:49.174160+00:00"
   }
 }
