@@ -20617,5 +20617,59 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-06T05:53:03+00:00",
     "first_alerted_at": "2026-12-06T08:23:01.909148+00:00"
+  },
+  "d7bbe4a7d861b4a3": {
+    "title": "Show HN: I have $200 Claude API credits",
+    "url": "https://www.5year.art/wall/",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T08:28:11+00:00",
+    "first_alerted_at": "2026-12-06T17:19:40.456370+00:00"
+  },
+  "6ffa9575302c3b39": {
+    "title": "Show HN: I built my wife a way to deploy Claude Code sites her clients can edit",
+    "url": "https://heyweb.ai/",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T13:40:00+00:00",
+    "first_alerted_at": "2026-12-06T17:19:41.685386+00:00"
+  },
+  "1fe4b92c6d65ebba": {
+    "title": "Chutes.ai Free API / Developer Tier",
+    "url": "https://llm.chutes.ai/v1`",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T17:19:35.634210+00:00",
+    "first_alerted_at": "2026-12-06T17:19:42.958820+00:00"
+  },
+  "867df0654d8c1da9": {
+    "title": "OpenCode Zen Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T17:19:35.634526+00:00",
+    "first_alerted_at": "2026-12-06T17:19:44.187697+00:00"
+  },
+  "2611fc067998112a": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T17:19:35.634548+00:00",
+    "first_alerted_at": "2026-12-06T17:19:45.409834+00:00"
+  },
+  "4b89875652a0eb6e": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/iceman-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-06T17:19:35.634563+00:00",
+    "first_alerted_at": "2026-12-06T17:19:46.638632+00:00"
   }
 }
