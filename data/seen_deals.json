@@ -20671,5 +20671,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-06T17:19:35.634563+00:00",
     "first_alerted_at": "2026-12-06T17:19:46.638632+00:00"
+  },
+  "69a8c52fc0ff3ce3": {
+    "title": "Anthropic Tokens on OpenRouter Are Up 3.6x Since Opus 5.5 - FourWeekMBA",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMmR5WGRLRzk1SWM2V2dycFB2TU5zcmowdVZXNktNY250Ylk2WTZOOTdUdENndFJ0dXZMVk1Ba3JyYzJIWmdQQUtSalFYaE1ETS1NN2d2Tll3bnFiSVlOX3NucEVOby01MFR4dkxnSllkc2lxOExKbF9OS205YVVQN1pRUGJkcjNjN3d0SjV3?oc=5",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-25T07:00:00+00:00",
+    "first_alerted_at": "2026-12-06T23:29:32.572902+00:00"
   }
 }
