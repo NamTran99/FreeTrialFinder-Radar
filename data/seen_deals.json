@@ -20680,5 +20680,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-10-25T07:00:00+00:00",
     "first_alerted_at": "2026-12-06T23:29:32.572902+00:00"
+  },
+  "457d5403b9c297cb": {
+    "title": "How to Get a Free Claude API in 2026 (8 Verified Ways) - GamsGo",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zcllhUjhwWjRLWkFyZlhvVHB1eEZXa0ZocGxiRnFCWVowMUhpalZLd0tJN2l1dHJFZzBZWjgtX2Z5U1BSaFZwNDA4U3F0amNVOEdXODNLRkU0QQ?oc=5",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-08-19T08:02:26+00:00",
+    "first_alerted_at": "2026-12-07T04:26:48.127154+00:00"
+  },
+  "689ccf9f1ab1c46c": {
+    "title": "Google Colab Credits Included in Google AI Ultra Aren't Usable",
+    "url": "https://www.reddit.com/r/GoogleColab/comments/1y86fb7/even_l4_is_unavailable/",
+    "provider": "Google",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T00:45:56+00:00",
+    "first_alerted_at": "2026-12-07T04:26:49.200564+00:00"
   }
 }
