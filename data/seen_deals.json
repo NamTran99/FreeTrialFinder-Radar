@@ -20698,5 +20698,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-07T00:45:56+00:00",
     "first_alerted_at": "2026-12-07T04:26:49.200564+00:00"
+  },
+  "cc93362f63b4c835": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/stealth-tinsel-alpha/\" target=\"_blank\" rel=\"noopener\">Tinsel Alpha</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/stealth-tinsel-alpha/\"",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T15:56:02.358470+00:00",
+    "first_alerted_at": "2026-12-07T15:56:07.680564+00:00"
   }
 }
