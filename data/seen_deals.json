@@ -20707,5 +20707,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-07T15:56:02.358470+00:00",
     "first_alerted_at": "2026-12-07T15:56:07.680564+00:00"
+  },
+  "836ebb9aa607a5d8": {
+    "title": "API credits benefit for eligible ChatGPT subscriptions",
+    "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T16:15:53+00:00",
+    "first_alerted_at": "2026-12-08T04:44:30.540657+00:00"
+  },
+  "3bed35ae694ed554": {
+    "title": "OpenAI AWS cybersecurity partnership: access, credits - NeoTeo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTNNeGZyVmlSN0lfWjJNbS16MHJSc285MDVlaFdpRHNWdFFqZ25sbWtJX0NoQU1vQmppZFkySFZJTWd1M3Q1ZzdRejJWX2otQ1JrMjN3Vk16TzZiR2F0Szc2eDNjSTFIbW5yTUlTOXhuUFEzZ2Vadlp6MU1CSzVJck1WeTZsVWRMaGxvckJWVGRPNzAyTFdQa3hJWGtPZWktcFFoTFBmNl91c0RZODFBcw?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T06:42:30+00:00",
+    "first_alerted_at": "2026-12-08T04:44:31.543435+00:00"
   }
 }
