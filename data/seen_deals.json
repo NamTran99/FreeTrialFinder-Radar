@@ -20734,5 +20734,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-08T00:00:00+00:00",
     "first_alerted_at": "2026-12-09T01:59:10.901913+00:00"
+  },
+  "b6eaade1ee1f0d96": {
+    "title": "Show HN: CoMemor- Stop coding agents from re-debugging the same repo errors",
+    "url": "https://comemor.tech/",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-09T04:54:12+00:00",
+    "first_alerted_at": "2026-12-09T14:22:28.650599+00:00"
   }
 }
