@@ -20743,5 +20743,59 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-09T04:54:12+00:00",
     "first_alerted_at": "2026-12-09T14:22:28.650599+00:00"
+  },
+  "262a320ad1a9999e": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/recursive-flint-v1.1/\" target=\"_blank\" rel=\"noopener\">Recursive: Flint 1.1 free</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/recursive-flint-v1.1/\"",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T05:08:55.440940+00:00",
+    "first_alerted_at": "2026-12-10T05:09:01.520698+00:00"
+  },
+  "b35f3cbad221edf9": {
+    "title": "OpenCode Zen Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/muse-ember-1-1-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T05:08:55.438860+00:00",
+    "first_alerted_at": "2026-12-10T05:09:02.583000+00:00"
+  },
+  "af62ae5a44022b7b": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T05:08:55.438892+00:00",
+    "first_alerted_at": "2026-12-10T05:09:03.751397+00:00"
+  },
+  "98f4a1c78d10e0f6": {
+    "title": "OpenAI AWS re:Invent 2026: Daybreak on Bedrock, Credits and Joint FDEs - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaGRfN0FFUnhGM1JqR3BURG1KNkd1bjdmYzFlWXhrZjltZUgzblQ1T0FPc0pBYmxnOTF2MHljR3hFLVRwU2hhSjBkdU1zSHdDckxZbkVYUzlJV1RuemZzSUV2WkNrNXdRaWdiV2lJck9sd0xCSWJxbkd6d1V3WU1nUjNvb1ZjZw?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-01T00:00:00+00:00",
+    "first_alerted_at": "2026-12-10T05:09:04.781496+00:00"
+  },
+  "d8ed53d6de1997ec": {
+    "title": "OpenAI and AWS expand their cybersecurity partnership with Bedrock models and credits - NeoTeo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTNNeGZyVmlSN0lfWjJNbS16MHJSc285MDVlaFdpRHNWdFFqZ25sbWtJX0NoQU1vQmppZFkySFZJTWd1M3Q1ZzdRejJWX2otQ1JrMjN3Vk16TzZiR2F0Szc2eDNjSTFIbW5yTUlTOXhuUFEzZ2Vadlp6MU1CSzVJck1WeTZsVWRMaGxvckJWVGRPNzAyTFdQa3hJWGtPZWktcFFoTFBmNl91c0RZODFBcw?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T06:42:30+00:00",
+    "first_alerted_at": "2026-12-10T05:09:05.815022+00:00"
+  },
+  "ee5ed51a2438a634": {
+    "title": "OpenRouter: Agents Used 76% of Its 790T Tokens in October - FourWeekMBA",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlp3Z3NKaFpZTy1XM2RjLWFhd05wbG5oVmdpMDZTYVY4Nm1jd3VHMWFMQW9LTHNfMWc4Y0ptRkdpNXFxMmowVzJCVTllNXlOaVExOFFKZjlBYWh6aXlBWHRlMENZd0VUUi0tQm1NTzN0OGFOUzFrb1lXLVNremNjLXF3STdiNm9CLXpN?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-07T08:00:00+00:00",
+    "first_alerted_at": "2026-12-10T05:09:06.874356+00:00"
   }
 }
