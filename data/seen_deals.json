@@ -20797,5 +20797,59 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-07T08:00:00+00:00",
     "first_alerted_at": "2026-12-10T05:09:06.874356+00:00"
+  },
+  "8bba00140c8e594d": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/meta-muse-ember-1.1/\" target=\"_blank\" rel=\"noopener\">Meta: Muse Ember 1.1 free</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/\"",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T21:07:20.719493+00:00",
+    "first_alerted_at": "2026-12-10T21:07:25.557490+00:00"
+  },
+  "d719cd04e4aa25ee": {
+    "title": "Show HN: Webrail - Compile websites into 0.2s HTTP calls for AI agents",
+    "url": "https://webrail.dev/",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T14:33:36+00:00",
+    "first_alerted_at": "2026-12-10T21:07:26.570291+00:00"
+  },
+  "24439c20e97d8592": {
+    "title": "AI coding tools' co-author lines credit random GitHub users",
+    "url": "https://news.ycombinator.com/item?id=50837099",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T12:09:24+00:00",
+    "first_alerted_at": "2026-12-10T21:07:27.562030+00:00"
+  },
+  "743dc9432f09355f": {
+    "title": "OpenCode Zen Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/flint-v1-1-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T21:07:20.717477+00:00",
+    "first_alerted_at": "2026-12-10T21:07:28.566932+00:00"
+  },
+  "4c4047e0ef06554e": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/muse-ember-1-1-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T21:07:20.717510+00:00",
+    "first_alerted_at": "2026-12-10T21:07:29.565003+00:00"
+  },
+  "51e4a71e95710fb0": {
+    "title": "Theory Ventures announces an RTX 5090 and $5K in OpenAI credits for its AI agent Bake Off - Digg",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9GY09pc2lKNXk2VDk0RWV5aEZVSG1hd080bU92bHk3WDFJeGprT2NYUllXNUltMTFOaW5BUzM5dTNCQQ?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-10T07:12:30+00:00",
+    "first_alerted_at": "2026-12-10T21:07:30.823614+00:00"
   }
 }
