@@ -20851,5 +20851,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-10T07:12:30+00:00",
     "first_alerted_at": "2026-12-10T21:07:30.823614+00:00"
+  },
+  "58ce47753ae243a5": {
+    "title": "OpenRouter vs Direct API: Enterprise Guide (2026) - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlJjV3lRS0xxak9Hamx3Q1doNW9HN0N6cFU4TGJiMFR3LV9ZWjJrWHkyc2xRYUw0eEJuUktLZ3k1cTNFQXRFZDV5SE04MU9pMFh3X0tqTEpjNnRGSUdFRWRIUGlWTEN5TjZUd2FNMEl6MGlwSm9HaEpsbFYxdXJyUw?oc=5",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-08-21T07:00:00+00:00",
+    "first_alerted_at": "2026-12-11T10:58:58.266157+00:00"
+  },
+  "8c74ecbf33a8accf": {
+    "title": "Anthropic Begins Expiring New Claude Usage Credits - Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS01OSzZrNHpES2dhT1RNeUJuQmhDY0I2eGI2ZWVxMFlFbllPbDBiOTFGNUJDQmtsLTlyaXVLbmZOTFFVdkh4Z1Y4YXJrelF3elVDMGtZVzA3YU5EYXE5Mm9WNW05cEdCOENFdk1IQ0ZPYnVsdUd1Tkp2SW1CUW1aR1pR?oc=5",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-07T16:07:00+00:00",
+    "first_alerted_at": "2026-12-11T10:58:59.302474+00:00"
   }
 }
