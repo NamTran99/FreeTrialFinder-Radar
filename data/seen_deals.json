@@ -20869,5 +20869,41 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-07T16:07:00+00:00",
     "first_alerted_at": "2026-12-11T10:58:59.302474+00:00"
+  },
+  "58b200b3f931d626": {
+    "title": "<a href=\"https://freellm.net/models/groq/openai-gpt-oss-120b-2/\" target=\"_blank\" rel=\"noopener\">GPT-OSS 120B</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2/\"",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T03:58:19.937540+00:00",
+    "first_alerted_at": "2026-12-12T03:58:23.720866+00:00"
+  },
+  "9a27ce49b1a4a525": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T03:58:19.936502+00:00",
+    "first_alerted_at": "2026-12-12T03:58:24.696905+00:00"
+  },
+  "74390245d1e8e6e9": {
+    "title": "Groq Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2/\"",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T03:58:19.936770+00:00",
+    "first_alerted_at": "2026-12-12T03:58:25.663478+00:00"
+  },
+  "1d676fee965c66c1": {
+    "title": "OpenRouter Allocates Nearly 80% of Tokens to Agents - Brief IA",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1RyWC1YOTNCMVBrVkI2QTFqSFpTQTl0Yk5HSjBJZXdBWGZfR2gyQWtFS1ZmeUttYk5SejVBY3k3RWVSbXZuZFVKb1liMVJuTDhhNGVuZ0Jtd20wSEJOaHFGdmdhdHZxXzlxVVRNc2tYeDBBZ0xoM2RXMmh6Q19jTFhmYmR0a0hHQ0plOQ?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-09T14:13:12+00:00",
+    "first_alerted_at": "2026-12-12T03:58:26.629697+00:00"
   }
 }

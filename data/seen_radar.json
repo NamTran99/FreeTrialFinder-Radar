@@ -694,5 +694,11 @@
     "source": "V2EX Latest (0💬)",
     "score": 100,
     "discovered_at": "2026-12-11T10:59:01.147535+00:00"
+  },
+  "https://github.com/airoman/dipolar-e8-llm": {
+    "title": "airoman/dipolar-e8-llm: LUT-free Dense E8 LLM engine (3.625/4.625 bpw production, 0 B LUT, 0 NaN) for AMD iGPU, Apple Metal, Intel Arc",
+    "source": "GitHub Repo (⭐0)",
+    "score": 85,
+    "discovered_at": "2026-12-12T03:58:28.072242+00:00"
   }
 }
