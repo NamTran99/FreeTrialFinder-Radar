@@ -20905,5 +20905,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-09T14:13:12+00:00",
     "first_alerted_at": "2026-12-12T03:58:26.629697+00:00"
+  },
+  "6e89356ed2c45f6f": {
+    "title": "OpenRouter Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/meta-muse-ember-1.1/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T19:17:49.000772+00:00",
+    "first_alerted_at": "2026-12-12T19:17:54.032961+00:00"
   }
 }
