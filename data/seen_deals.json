@@ -20914,5 +20914,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-12T19:17:49.000772+00:00",
     "first_alerted_at": "2026-12-12T19:17:54.032961+00:00"
+  },
+  "c2f307d1658f38cf": {
+    "title": "ChatGPT API Credits: Up to $500/Month Free (How to Claim) - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMTRGOUhsdVdqMmFmM3RPQUJORTU5NGlGcElnUFRETjVMVjhhNG92bW05SXFsS2VuVEhuSnlxZHdyVUlvTmp6VnBlMmhiOUlObThFMWNWUkcxQ2RWM2U1RFdhMGJVejZ6XzE1RGxkVFQtdjFaeVQtRDdfVW1DSk8yVWJ4VElSeXpweWxFaUR1dHR4SEdoSVg3SncyeXhubWJydjMtOU1mNklQelQxQWc0?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-12-13T08:02:18.566676+00:00"
+  },
+  "0b52fcd01c0cc538": {
+    "title": "Meta’s Free Ember Ran 460x GPT-6.3 Astra’s OpenRouter Tokens - FourWeekMBA",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzI3NVJsTlgxbDktNm1sX0ZidUp4TnJneDVuVEdtSGRxZW5adl9FbU80WTItQzdCMUxHeG5maXNXSjZDVllHSzNOazZESEV0SXdpZV9VWmJIeFo1RUFob3hnb2Q2MGpJSktGbXlYdWZqdUs1dXNESzVsbzBoRUIyM3FsSWxZQzJPNFBuTmZaNA?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T19:53:11+00:00",
+    "first_alerted_at": "2026-12-13T08:02:19.644689+00:00"
   }
 }
