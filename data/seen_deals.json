@@ -20932,5 +20932,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-12T19:53:11+00:00",
     "first_alerted_at": "2026-12-13T08:02:19.644689+00:00"
+  },
+  "45ff86b682d40d84": {
+    "title": "Ask HN: Should I switch Cursor plans?",
+    "url": "https://news.ycombinator.com/item?id=50881090",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-13T20:53:42+00:00",
+    "first_alerted_at": "2026-12-13T23:57:16.669079+00:00"
+  },
+  "a0c91473ee395f7c": {
+    "title": "OpenAI launches effort to invest $1 million of API credits for developers from middle and low-income countries - The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOWFdkVEZJNXdWT3VqbGRZR2w2eTRvX1h6SThqeVBQam9ROGtKQmNNU092M1FGckhLWmYzWkpVRm9pRkhJX093UXZ3VjBqa09lUnFEWC1zSDg2V0ZKc1l2OUgzd1RrMGEyWXlLdGdRSTYtRlU1RVA5YWxpd29zTkh3a3ppdzNMQmtfZ1BHMC00TWlRWkpxeS0yMlVjblRLdWRMejY5dlA1TzNtSVN4eEduQUdRV01kZUZVbl84VXdtSy1Qb1J4aFVSbF9sWjZMMUVyOEliWnhMUHdfeHdLNWpvWFpxT3FYTThoay1DVnhRblNkTTY1cFc5VXFJUy1WQ1QyTXJ3SQ?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2024-09-25T07:00:00+00:00",
+    "first_alerted_at": "2026-12-13T23:57:17.781149+00:00"
   }
 }
