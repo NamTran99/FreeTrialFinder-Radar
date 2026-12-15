@@ -730,5 +730,11 @@
     "source": "GitHub Repo (⭐0)",
     "score": 105,
     "discovered_at": "2026-12-14T12:04:55.824114+00:00"
+  },
+  "https://github.com/webinstudio-plugins/webin-x402-mcp-gateway": {
+    "title": "webinstudio-plugins/webin-x402-mcp-gateway: Live Cloudflare Workers MCP & x402 Gateway (41+ edge APIs, 118-API suite): <1ms prompt-injection firewall, CVE",
+    "source": "GitHub Repo (⭐0)",
+    "score": 85,
+    "discovered_at": "2026-12-15T10:13:06.924126+00:00"
   }
 }

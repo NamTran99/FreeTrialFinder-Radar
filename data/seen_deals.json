@@ -20950,5 +20950,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2024-09-25T07:00:00+00:00",
     "first_alerted_at": "2026-12-13T23:57:17.781149+00:00"
+  },
+  "80e23162c214a312": {
+    "title": "OpenAI Offers YC Startups $2M in API Credits for Equity - AI Weekly",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVR1aVBheEFhaXFwTGZBNU9lT3ltNV9uVEdVQjZ1c04tVUczMXR0am9IemFMQkpvZkhnc2Z0N3I4WUE2YjZGcjlzSXdicldFSGJDYnZnWnFKUExKUnY4WlNDREdSZUlmRzZkRlNlTWdJRFQtb2s0Y3pZZVR3Smc2MDllWXYtMTJv?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-05-20T07:00:00+00:00",
+    "first_alerted_at": "2026-12-15T10:13:02.324023+00:00"
+  },
+  "e999d37df800f691": {
+    "title": "Anthropic AI for Science: 20 Partners Get Claude Credits - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbjJiRGlJendVWV82TWxJbWJfa3RsYzU5VDlOR2JOR2pvUlhNU2dEbUJKakFvRVYwX2pxQ1QxY0Z2dlFMMHJRVUd0N1ZwUGRBZlJaeWI3SjdfLWQzb29NdnIyMzBua0xhRlBOb2tvZ0t2OWY4WFpJUi1fdXdkTzljeGQtMTZsNkt5SzJnekFkSHR3d05IbEhCQUVkVHVyaWVEVmJEVUJLZW8?oc=5",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-28T07:00:00+00:00",
+    "first_alerted_at": "2026-12-15T10:13:03.569417+00:00"
   }
 }
