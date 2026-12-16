@@ -20968,5 +20968,59 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-10-28T07:00:00+00:00",
     "first_alerted_at": "2026-12-15T10:13:03.569417+00:00"
+  },
+  "ded01652f8169647": {
+    "title": "Sea and OpenAI bring Codex hackathon to Malaysia, awarding US$50,000 in API credits - Tech Critter",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBxbWJFaXFxODlka2RMR1I1UEJVOGk0cEgwalJ2TFA1bWFfNmtGaDdwVmIxeWJCYmxFOHRzUWV0NzdIQTV2ODNHTlA4eWx3Rmtweklja1gzQk9XWnlpNjVCNWtIMVFYUXdlbVNFanp1VVBsSzZzWGFFTmJCaS0?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-15T11:00:34+00:00",
+    "first_alerted_at": "2026-12-16T04:48:12.628974+00:00"
+  },
+  "4beeaf3acf755a0e": {
+    "title": "Use Claude API credits with Vercel AI Gateway - Vercel",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hbkg1ZnRJWFJCMG93Zm1vQjc0dFJRLWhkRHN1ZGtvSnNBa2d5WF9wbjNTMm1KQnJwSVZERUlqRlhVNHp5RUZkdHpJVmludm1nanhXaFpjVUIxbnVGSTBz?oc=5",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-12-16T04:48:13.653914+00:00"
+  },
+  "ede0aca2ddb6e4d6": {
+    "title": "Ask HN: is there a way to resume codex review from Claude code?",
+    "url": "https://news.ycombinator.com/item?id=50913300",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T01:03:48+00:00",
+    "first_alerted_at": "2026-12-16T04:48:16.918242+00:00"
+  },
+  "9b3bc92d76c2db9f": {
+    "title": "Show HN: Agent Watch by Verity [video]",
+    "url": "https://www.youtube.com/watch?v=C06bkOuUMm8",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-15T11:55:18+00:00",
+    "first_alerted_at": "2026-12-16T04:48:17.953561+00:00"
+  },
+  "715c76b2793bc0b4": {
+    "title": "Show HN: Tandem, an editor where Claude Code edits your local files with you",
+    "url": "https://github.com/bloknayrb/tandem",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-15T14:30:01+00:00",
+    "first_alerted_at": "2026-12-16T04:48:18.940782+00:00"
+  },
+  "8252da65961f7f6d": {
+    "title": "OpenAI, Amazon expand AI partnership with cyber models and $25m credits - scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlhuMG5NeVlmU09EbmtIMWhoMG02NzNuLXY2MkdsLV9XV0kwME5HX1Z0TFFlRU51TEJMcmZZS3dXME41MVgtVVZiODlVd295QmNTUzRRR0NubzRrbmV3QTFLSWhPM2hEZGhBdDFyMTlxemRxT1hkREZyQzc2TGZsUWk1Wko3WE5RNWJLYWUyc1h1SEQxRzJzcW9NU2xCRkNuOFBVWGU0aHVtcERxcWtVa3Vham1JZjJM?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-02T08:00:00+00:00",
+    "first_alerted_at": "2026-12-16T04:48:19.948813+00:00"
   }
 }

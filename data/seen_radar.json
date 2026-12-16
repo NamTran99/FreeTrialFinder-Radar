@@ -736,5 +736,23 @@
     "source": "GitHub Repo (⭐0)",
     "score": 85,
     "discovered_at": "2026-12-15T10:13:06.924126+00:00"
+  },
+  "https://www.v2ex.com/t/1265131": {
+    "title": "白嫖 KVM VPS 邀请注册",
+    "source": "V2EX Latest (0💬)",
+    "score": 85,
+    "discovered_at": "2026-12-16T04:48:21.683154+00:00"
+  },
+  "https://github.com/mcp-dir/whoop-mcp": {
+    "title": "mcp-dir/whoop-mcp: Hosted WHOOP MCP server: connect WHOOP to Claude, ChatGPT and Cursor with one URL. Recovery, HRV, sleep, strai",
+    "source": "GitHub Repo (⭐4)",
+    "score": 85,
+    "discovered_at": "2026-12-16T04:48:21.683935+00:00"
+  },
+  "https://github.com/linkmcp-io/linkmcp": {
+    "title": "linkmcp-io/linkmcp: Hosted LinkedIn MCP server. Connect your own LinkedIn account to Claude, ChatGPT, Codex, Cursor, Gemini CLI or",
+    "source": "GitHub Repo (⭐4)",
+    "score": 85,
+    "discovered_at": "2026-12-16T04:48:21.683983+00:00"
   }
 }
