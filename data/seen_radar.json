@@ -754,5 +754,11 @@
     "source": "GitHub Repo (⭐4)",
     "score": 85,
     "discovered_at": "2026-12-16T04:48:21.683983+00:00"
+  },
+  "https://github.com/ytqfdzr/cli-agent-dispatch": {
+    "title": "ytqfdzr/cli-agent-dispatch: 让主agent使用标准cli调用其他不允许反代/api接入的平台,快乐白嫖积分",
+    "source": "GitHub Repo (⭐0)",
+    "score": 105,
+    "discovered_at": "2026-12-16T15:42:56.952921+00:00"
   }
 }

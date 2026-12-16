@@ -21022,5 +21022,41 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-02T08:00:00+00:00",
     "first_alerted_at": "2026-12-16T04:48:19.948813+00:00"
+  },
+  "85b062d25a18a2c6": {
+    "title": "Use ChatGPT API credits with Vercel AI Gateway - Vercel",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aUWl5UEVPcWktb0c0ZktWTVlFeXZGbmRnd0FXcVYwd0xibm5Sd01OMll1MzBpU2FnWVVFa3ZESUpEcTJjOHZGekVUNlJtYmF0N3otQ2h4LUU5NXJVcFFmbw?oc=5",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-29T07:00:00+00:00",
+    "first_alerted_at": "2026-12-16T15:42:50.859551+00:00"
+  },
+  "27efee61601fdc6b": {
+    "title": "Cloudflare Workers AI Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T15:42:45.759273+00:00",
+    "first_alerted_at": "2026-12-16T15:42:52.088729+00:00"
+  },
+  "daca507115aab73c": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fthinkingmachines%2Finkling-2-small/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T15:42:45.759321+00:00",
+    "first_alerted_at": "2026-12-16T15:42:53.264480+00:00"
+  },
+  "7ff60b9bf33dd8f0": {
+    "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
+    "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T11:21:07+00:00",
+    "first_alerted_at": "2026-12-16T15:42:54.392993+00:00"
   }
 }
