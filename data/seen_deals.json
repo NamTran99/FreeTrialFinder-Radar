@@ -21058,5 +21058,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-16T11:21:07+00:00",
     "first_alerted_at": "2026-12-16T15:42:54.392993+00:00"
+  },
+  "5c9b38212a080863": {
+    "title": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+    "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-16T16:21:18+00:00",
+    "first_alerted_at": "2026-12-16T22:50:04.034064+00:00"
   }
 }
