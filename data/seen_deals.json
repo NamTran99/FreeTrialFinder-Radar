@@ -21076,5 +21076,32 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-17T02:00:17+00:00",
     "first_alerted_at": "2026-12-17T02:55:59.809940+00:00"
+  },
+  "427fcf4cb727244c": {
+    "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+    "url": "https://www.impulselabs.ai/",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-17T15:08:05+00:00",
+    "first_alerted_at": "2026-12-17T15:55:44.876846+00:00"
+  },
+  "5752a53dafd620da": {
+    "title": "Cloudflare Workers AI Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1017/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-17T15:55:39.579880+00:00",
+    "first_alerted_at": "2026-12-17T15:55:46.005187+00:00"
+  },
+  "b0841f2230f36777": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-17T15:55:39.579911+00:00",
+    "first_alerted_at": "2026-12-17T15:55:47.075619+00:00"
   }
 }
