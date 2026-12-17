@@ -21067,5 +21067,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-16T16:21:18+00:00",
     "first_alerted_at": "2026-12-16T22:50:04.034064+00:00"
+  },
+  "13cdde1d2becc3e1": {
+    "title": "Malaysian Coders Win US$50,000 In OpenAI Credits For Practical SME Tools - TRP | The Rakyat Post",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTJ4S1VXcDNEcTMzZkFUNFIxYnloMWVMTTdjanNtcktCV283RGoxQWpJTF9NS2lCN3N6d05OV3dydTdKb0tiQ0haTUl4dmJCeDRsZktpZHBLeUZ0a1k5M19NSklCNHA0Zmk4bTRmbjZHeVJlQXZON2tVd2dZS0dTWWlNWi1sOHlvSjZmUEVJMkZfZERISnRXbjhRYmhpUjZwZHQ5Wjd5alhPXzlDLWpGek5UUC1ITmlM?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-17T02:00:17+00:00",
+    "first_alerted_at": "2026-12-17T02:55:59.809940+00:00"
   }
 }
