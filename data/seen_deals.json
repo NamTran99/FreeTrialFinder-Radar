@@ -21130,5 +21130,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-18T11:05:17+00:00",
     "first_alerted_at": "2026-12-18T15:59:42.867407+00:00"
+  },
+  "916a1bceb3ef9c6a": {
+    "title": "Show HN: Distribution Factory – Manage Ad Campaigns from Claude Code or Codex",
+    "url": "https://telosplatforms.com/products/distribution-factory",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-18T22:44:37+00:00",
+    "first_alerted_at": "2026-12-18T23:47:06.900144+00:00"
   }
 }
