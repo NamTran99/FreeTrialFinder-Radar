@@ -21103,5 +21103,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-17T15:55:39.579911+00:00",
     "first_alerted_at": "2026-12-17T15:55:47.075619+00:00"
+  },
+  "7ce9e2e21ba92d93": {
+    "title": "Mistral AI Pricing 2026: Vibe Plans, API and Large 4 Costs - Fello AI",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOTcwSDgxdzY5WDV2Qll4M0VQcWVWZ3pDRWZsZmU0TGpFN1lnOENyN01yd0FqUmZuTkdnY01JUGZaeWdrREM0c3BnRXd0TXVW?oc=5",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-13T05:26:27+00:00",
+    "first_alerted_at": "2026-12-18T09:54:41.608754+00:00"
+  },
+  "88314acf9772093c": {
+    "title": "Claim your Google Cloud Credits in Google AI Studio - blog.google",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjJuQXllUkRfTG1mbVdOMVhfVk1wLWhySkdIVndNWGJtamhqaFBJVEhTUUg3NThaWEVPeDJNZktNUDAwd0FmN1NKV3Q4NDl5SEpYWHZKTFNPLUdWdXNNeGdvVHo2Rzl6aG04SkZYOWd5anBlaWFRX1R6TzkybWtIbTZKbnJGMWVIREZXZklkcHBraE16a1dMekRqV2ZWejl4NWd3?oc=5",
+    "provider": "Google",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-13T08:00:00+00:00",
+    "first_alerted_at": "2026-12-18T09:54:42.816318+00:00"
   }
 }
