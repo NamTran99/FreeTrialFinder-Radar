@@ -21121,5 +21121,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-13T08:00:00+00:00",
     "first_alerted_at": "2026-12-18T09:54:42.816318+00:00"
+  },
+  "375876307a65191b": {
+    "title": "Show HN: Extracting the Library of Congress' Newspapers",
+    "url": "https://snewpapers.com/connect",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-18T11:05:17+00:00",
+    "first_alerted_at": "2026-12-18T15:59:42.867407+00:00"
   }
 }
