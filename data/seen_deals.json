@@ -21139,5 +21139,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-18T22:44:37+00:00",
     "first_alerted_at": "2026-12-18T23:47:06.900144+00:00"
+  },
+  "5f2c3165fcbd4ad6": {
+    "title": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
+    "url": "https://news.ycombinator.com/item?id=50963547",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-19T10:07:59+00:00",
+    "first_alerted_at": "2026-12-19T15:06:51.052412+00:00"
   }
 }
