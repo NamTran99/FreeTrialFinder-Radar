@@ -21148,5 +21148,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-19T10:07:59+00:00",
     "first_alerted_at": "2026-12-19T15:06:51.052412+00:00"
+  },
+  "703afc5342c577bc": {
+    "title": "Google Gemini Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-helium/\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-20T12:57:31.697924+00:00",
+    "first_alerted_at": "2026-12-20T12:57:36.476834+00:00"
   }
 }
