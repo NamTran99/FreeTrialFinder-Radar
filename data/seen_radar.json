@@ -844,5 +844,11 @@
     "source": "GitHub Repo (⭐0)",
     "score": 105,
     "discovered_at": "2026-12-20T17:35:57.306770+00:00"
+  },
+  "https://www.nodeseek.com/post-1144095-1": {
+    "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+    "source": "NodeSeek",
+    "score": 85,
+    "discovered_at": "2026-12-20T20:54:52.760336+00:00"
   }
 }

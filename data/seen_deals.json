@@ -21166,5 +21166,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-20T15:12:17+00:00",
     "first_alerted_at": "2026-12-20T17:35:54.419282+00:00"
+  },
+  "7557941c76202c09": {
+    "title": "Claude Startups Credits Paused: What Founders Keep (2026) - explainx.ai",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZVJHVUJMMTVpcHBFekszUmJ2aVpDZ1RzdGYxVkFzd0IxcXYxcFFDaUQ1T29USi1ybWRtSVFJOThRZUJHREU5S0JMSm1vZWYxNVkwajhhbi1hX0FFZm90UHlGN0duV0FDU1l4c1Vib3FOaTlGT2l3bElBSzdRZFlFb1lBVXgySm42VkZQOFJ6YVBhRi1ZbXJTc3lYeGphdw?oc=5",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-10-09T07:00:00+00:00",
+    "first_alerted_at": "2026-12-20T20:54:50.211106+00:00"
   }
 }
