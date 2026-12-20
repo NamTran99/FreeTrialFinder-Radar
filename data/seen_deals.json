@@ -21157,5 +21157,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-20T12:57:31.697924+00:00",
     "first_alerted_at": "2026-12-20T12:57:36.476834+00:00"
+  },
+  "b226950401401b36": {
+    "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+    "url": "https://lilt.work",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-20T15:12:17+00:00",
+    "first_alerted_at": "2026-12-20T17:35:54.419282+00:00"
   }
 }
