@@ -21175,5 +21175,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-10-09T07:00:00+00:00",
     "first_alerted_at": "2026-12-20T20:54:50.211106+00:00"
+  },
+  "748070ddcb98f1f2": {
+    "title": "OpenRouter data shows 44x token growth as AI spending lags behind - Crypto Briefing",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FZTB0bmNKRFpXTUtKTHR4WHF0Ti1ia3ZiUEdjRTJVRGk4b3VFUFhJeTUzeXlyTVV0ZWZhTjNiM2FfWHNTS2U5ckhBYUFzWGd0ME96WWJnZ2ZfQV9OcjNCX3NZZk1ZTllJX1hhczV5aXhTTXNiQmRVRQ?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-26T08:00:00+00:00",
+    "first_alerted_at": "2026-12-21T00:02:42.579015+00:00"
   }
 }
