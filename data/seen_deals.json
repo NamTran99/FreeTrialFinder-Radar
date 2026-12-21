@@ -21184,5 +21184,32 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-26T08:00:00+00:00",
     "first_alerted_at": "2026-12-21T00:02:42.579015+00:00"
+  },
+  "048c63c608674da9": {
+    "title": "Show HN: Olivares AI, a Linux server for all the AI and local models",
+    "url": "https://olivares.ai/",
+    "provider": "Anthropic",
+    "score": 90,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-21T15:18:05+00:00",
+    "first_alerted_at": "2026-12-21T22:10:17.877959+00:00"
+  },
+  "52f58b3479d6693f": {
+    "title": "Olivares AI, a Linux server for all your AI",
+    "url": "https://news.ycombinator.com/item?id=50991552",
+    "provider": "Anthropic",
+    "score": 90,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-21T14:59:58+00:00",
+    "first_alerted_at": "2026-12-21T22:10:19.074183+00:00"
+  },
+  "4fdfe6aa48f727df": {
+    "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+    "url": "https://github.com/theogravity/white-whale",
+    "provider": "Anthropic",
+    "score": 75,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2026-12-21T21:33:10+00:00",
+    "first_alerted_at": "2026-12-21T22:10:20.270679+00:00"
   }
 }
