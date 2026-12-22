@@ -21229,5 +21229,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-22T02:01:00+00:00",
     "first_alerted_at": "2026-12-22T03:25:06.447150+00:00"
+  },
+  "92e81ce122476b18": {
+    "title": "Missing a token, Claude Code opened .env in 38 of 40 runs, 3 of 40 on Opus 5.5",
+    "url": "https://github.com/Balistid/balistid-lab/tree/main/experiments/2026-12-22-agent-touch",
+    "provider": "Anthropic",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-22T15:12:51+00:00",
+    "first_alerted_at": "2026-12-22T17:47:00.686020+00:00"
+  },
+  "47cdfca246aa9974": {
+    "title": " Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-22T17:46:54.938300+00:00",
+    "first_alerted_at": "2026-12-22T17:47:04.364992+00:00"
   }
 }
