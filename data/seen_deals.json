@@ -21247,5 +21247,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-22T17:46:54.938300+00:00",
     "first_alerted_at": "2026-12-22T17:47:04.364992+00:00"
+  },
+  "705d957804963984": {
+    "title": "Claude API Credits Disappearing: User Reports Sudden Loss - Emergent",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1YkE3cEtSejdrMzBhY2xMZkZuekI5bTdtWmFvalRTeDkwYmVKMzQ2dlA5d0ZXaVJWd3lJNDNYc29WVThUSmNWVWpKZ3VDS1JhdXJhTndFTVZVdWhIQ3M0ZlFDMWY4dzNBUmxQOG5zUTBjeWJwd2pmYw?oc=5",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-11-02T08:00:00+00:00",
+    "first_alerted_at": "2026-12-22T22:37:56.567445+00:00"
   }
 }
