@@ -21211,5 +21211,23 @@
     "confidence": "DIRECT_IDE",
     "discovered_at": "2026-12-21T21:33:10+00:00",
     "first_alerted_at": "2026-12-21T22:10:20.270679+00:00"
+  },
+  "b473ed712c8b516e": {
+    "title": "What Is OpenRouter? One API Key, 700+ AI Models, a 5.5% Fee - Digital Boom",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLbWp3bkktLWhuUV8yN2ctQzJJbnBFTkNKcjFwUnFiQVdwX3dTWDA0eVdnRTBIcVluendNZXdoVXJSMFh3OWZvckVnYXhlWFN6RjFtbjQ2ZC0?oc=5",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-22T02:22:37+00:00",
+    "first_alerted_at": "2026-12-22T03:25:05.229860+00:00"
+  },
+  "b18d6357ece14579": {
+    "title": "OpenAI credits GPT-Ada with proof toward real-time particle simulations - Superpower Daily",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaVJaWm4yMl93ZG1ENFRRUk9oZXdtZGthTmRUdDNjeFpSOXJ3eDdmWmNxSVc3endRdVYzazV3cTE3bThFYlp3SVJTS3dkcXlNdzUtUGFtRzRfcmVOb3ZDalVtV3dnakdqZ1I5T1VhbmJrLWQ0X0ZQOGRIRUhCUDJEN0E4WFVPeVBSNkZ0TDg0NmNpOURJcmhtN0NwakRBbVdFVENaUDJPb3o?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-22T02:01:00+00:00",
+    "first_alerted_at": "2026-12-22T03:25:06.447150+00:00"
   }
 }
