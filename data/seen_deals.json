@@ -21256,5 +21256,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-11-02T08:00:00+00:00",
     "first_alerted_at": "2026-12-22T22:37:56.567445+00:00"
+  },
+  "819820247d76c283": {
+    "title": "Antinuous drops Claude, offers $1.2M in OpenAI credits to defectors - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFA4MWYwOXZJZDgyaWpDbm9qUG5qbE1KdkJlUk1TeHV2RlJsYS1qZU52SXpVUGs1MGpvakJmaGUwNV9DUzFjMXFScF96dC12c0c5d3F1LW1qVkNuNFJ6VHFnU2NKMlJWUlFLUHRLbzVuTjVPeWlKNDdPdGZQSEowLTNNQ1ZwbkpvUS1mSjlNa1pOZFU4S1lsTy1kWFBndDMz?oc=5",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T09:04:26+00:00",
+    "first_alerted_at": "2026-12-23T09:39:50.258114+00:00"
   }
 }
