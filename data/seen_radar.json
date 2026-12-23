@@ -886,5 +886,17 @@
     "source": "NodeSeek",
     "score": 85,
     "discovered_at": "2026-12-22T22:37:58.437063+00:00"
+  },
+  "https://www.v2ex.com/t/1266863": {
+    "title": "跑高并发/AI 抓数据太烧流量？无限流量端口 $0.38/天起，还有免费 IP 领取",
+    "source": "V2EX Latest (0💬)",
+    "score": 85,
+    "discovered_at": "2026-12-23T02:59:44.535569+00:00"
+  },
+  "https://github.com/CelebrityITPro/alert-enrichment-agent": {
+    "title": "CelebrityITPro/alert-enrichment-agent: Open-source security alert enrichment pipeline + LangGraph triage agent: threat intel (AbuseIPDB, VirusTotal, ",
+    "source": "GitHub Repo (⭐0)",
+    "score": 85,
+    "discovered_at": "2026-12-23T02:59:44.536255+00:00"
   }
 }
