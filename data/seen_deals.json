@@ -21274,5 +21274,977 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-23T16:28:03+00:00",
     "first_alerted_at": "2026-12-23T16:56:44.632496+00:00"
+  },
+  "5a3e46719efd8fc6": {
+    "title": "Mistral AI#mistral-ai Free API / Developer Tier",
+    "url": "https://console.mistral.ai/api-keys\"",
+    "provider": "Mistral",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548887+00:00",
+    "first_alerted_at": "2026-12-23T21:46:20.378896+00:00"
+  },
+  "afb03fe5c80e4a05": {
+    "title": "Cloudflare Workers AI#cloudflare-workers-ai Free API / Developer Tier",
+    "url": "https://dash.cloudflare.com/profile/api-tokens\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548748+00:00",
+    "first_alerted_at": "2026-12-23T21:46:21.582429+00:00"
+  },
+  "d23703fff40909d9": {
+    "title": "LLM7.io#llm7io Free API / Developer Tier",
+    "url": "https://token.llm7.io\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548851+00:00",
+    "first_alerted_at": "2026-12-23T21:46:22.781857+00:00"
+  },
+  "1623018241a356c4": {
+    "title": "<a href=\"https://freellm.net/models/grok-xai/grok-2-mini/\" target=\"_blank\" rel=\"noopener\"><code>grok-2-mini</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/grok-(xai)/grok-2-mini/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549613+00:00",
+    "first_alerted_at": "2026-12-23T21:46:23.980011+00:00"
+  },
+  "2e62bd4cd175e305": {
+    "title": "<a href=\"https://freellm.net/models/grok-xai/grok-2/\" target=\"_blank\" rel=\"noopener\"><code>grok-2</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/grok-(xai)/grok-2/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549631+00:00",
+    "first_alerted_at": "2026-12-23T21:46:25.198200+00:00"
+  },
+  "c0327450c2772d53": {
+    "title": "<a href=\"https://freellm.net/models/llm7-io/deepseek-v4-flash-0731/\" target=\"_blank\" rel=\"noopener\"><code>DeepSeek-V4-Flash-0731</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/deepseek-v4-flash-0731/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550240+00:00",
+    "first_alerted_at": "2026-12-23T21:46:26.402473+00:00"
+  },
+  "9873b4e8fa70d5a3": {
+    "title": "<a href=\"https://freellm.net/models/gonka-broker/zai-org-glm-5-3-flash/\" target=\"_blank\" rel=\"noopener\"><code>zai-org/GLM-5.3-Flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/gonka-broker/zai-org-glm-5-3-flash/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550730+00:00",
+    "first_alerted_at": "2026-12-23T21:46:27.605783+00:00"
+  },
+  "2540ffbe7b3671d6": {
+    "title": "<a href=\"https://freellm.net/models/gonka-broker/deepseek-ai-deepseek-v4-flash-0731/\" target=\"_blank\" rel=\"noopener\"><code>deepseek-ai/DeepSeek-V4-Flash-0731</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/gonka-broker/deepseek-ai-deepseek-v4-flash-0731/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550747+00:00",
+    "first_alerted_at": "2026-12-23T21:46:28.802090+00:00"
+  },
+  "d74a53d96e5c71d6": {
+    "title": "<a href=\"https://freellm.net/models/gonka-broker/minimaxai-minimax-m2-7/\" target=\"_blank\" rel=\"noopener\"><code>MiniMaxAI/MiniMax-M2.7</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/gonka-broker/minimaxai-minimax-m2-7/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550764+00:00",
+    "first_alerted_at": "2026-12-23T21:46:30.009027+00:00"
+  },
+  "c79f3f1e053e94a9": {
+    "title": "<a href=\"https://freellm.net/models/gonka-broker/baai-bge-m3/\" target=\"_blank\" rel=\"noopener\"><code>BAAI/bge-m3</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/gonka-broker/baai-bge-m3/\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550782+00:00",
+    "first_alerted_at": "2026-12-23T21:46:31.209679+00:00"
+  },
+  "75d3f46ee0906b4d": {
+    "title": "OpenRouter#openrouter Free API / Developer Tier",
+    "url": "https://openrouter.ai/workspaces/default/keys\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548724+00:00",
+    "first_alerted_at": "2026-12-23T21:46:32.409961+00:00"
+  },
+  "6d4ace4aa8a984bb": {
+    "title": "Google Gemini#google-gemini Free API / Developer Tier",
+    "url": "https://aistudio.google.com/app/apikey\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548832+00:00",
+    "first_alerted_at": "2026-12-23T21:46:33.643229+00:00"
+  },
+  "9c0d666babcd373b": {
+    "title": "Groq#groq Free API / Developer Tier",
+    "url": "https://console.groq.com/keys\"",
+    "provider": "Groq",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548905+00:00",
+    "first_alerted_at": "2026-12-23T21:46:34.842895+00:00"
+  },
+  "1e5815bc434bebab": {
+    "title": "<a href=\"https://freellm.net/models/google-gemini/gemini-helium/\" target=\"_blank\" rel=\"noopener\"><code>gemini-helium</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-helium/\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549291+00:00",
+    "first_alerted_at": "2026-12-23T21:46:36.040227+00:00"
+  },
+  "37f75a967734e18e": {
+    "title": "<a href=\"https://freellm.net/models/google-gemini/gemini-4-hydrogen/\" target=\"_blank\" rel=\"noopener\"><code>gemini-4-hydrogen</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-4-hydrogen/\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549308+00:00",
+    "first_alerted_at": "2026-12-23T21:46:37.248363+00:00"
+  },
+  "cd3eb6ac747fda78": {
+    "title": "<a href=\"https://freellm.net/models/google-gemini/gemini-3-8-flash/\" target=\"_blank\" rel=\"noopener\"><code>gemini-3.8-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-3-8-flash/\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549325+00:00",
+    "first_alerted_at": "2026-12-23T21:46:38.458237+00:00"
+  },
+  "0bc78c6b6db83944": {
+    "title": "<a href=\"https://freellm.net/models/google-gemini/gemini-3-7-flash/\" target=\"_blank\" rel=\"noopener\"><code>gemini-3.7-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-3-7-flash/\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549341+00:00",
+    "first_alerted_at": "2026-12-23T21:46:39.658144+00:00"
+  },
+  "6385ef61778841eb": {
+    "title": "<a href=\"https://freellm.net/models/google-gemini/gemini-3-6-flash/\" target=\"_blank\" rel=\"noopener\"><code>gemini-3.6-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/google-gemini/gemini-3-6-flash/\"",
+    "provider": "Google",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549356+00:00",
+    "first_alerted_at": "2026-12-23T21:46:40.866692+00:00"
+  },
+  "996e355dfeb9f148": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/stealth-crouton-alpha/\" target=\"_blank\" rel=\"noopener\"><code>stealth/crouton-alpha</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/stealth-crouton-alpha/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549855+00:00",
+    "first_alerted_at": "2026-12-23T21:46:42.080159+00:00"
+  },
+  "0ed924d6ef41e803": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/\" target=\"_blank\" rel=\"noopener\"><code>nvidia/nemotron-3.5-super-vl:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/nvidia-nemotron-3.5-super-vl/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549871+00:00",
+    "first_alerted_at": "2026-12-23T21:46:43.276125+00:00"
+  },
+  "0b5dbd6152744401": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/\" target=\"_blank\" rel=\"noopener\"><code>nvidia/nemotron-3-ultra-550b-a55b:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-ultra-550b-a55b/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549886+00:00",
+    "first_alerted_at": "2026-12-23T21:46:44.507295+00:00"
+  },
+  "9f3a77560cb7923e": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/\" target=\"_blank\" rel=\"noopener\"><code>dots-studio/dots-3-note-preview:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/dots-studio-dots-3-note-preview/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549901+00:00",
+    "first_alerted_at": "2026-12-23T21:46:45.706619+00:00"
+  },
+  "2cf369b43c1919fe": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/stealth-tinsel-alpha/\" target=\"_blank\" rel=\"noopener\"><code>stealth/tinsel-alpha</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/stealth-tinsel-alpha/\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549914+00:00",
+    "first_alerted_at": "2026-12-23T21:46:47.144977+00:00"
+  },
+  "226aeb087e629449": {
+    "title": "<a href=\"https://freellm.net/models/mistral-ai/codestral/\" target=\"_blank\" rel=\"noopener\"><code>codestral</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/codestral/\"",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550293+00:00",
+    "first_alerted_at": "2026-12-23T21:46:48.346675+00:00"
+  },
+  "c89b5ddb234108bc": {
+    "title": "<a href=\"https://freellm.net/models/mistral-ai/mistral-medium-3-5-128b/\" target=\"_blank\" rel=\"noopener\"><code>mistral-medium-3-5-128b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/mistral-medium-3-5-128b/\"",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550315+00:00",
+    "first_alerted_at": "2026-12-23T21:46:49.546352+00:00"
+  },
+  "abedc8c903e2d188": {
+    "title": "<a href=\"https://freellm.net/models/mistral-ai/mistral-small-4/\" target=\"_blank\" rel=\"noopener\"><code>mistral-small-4</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/mistral-small-4/\"",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550331+00:00",
+    "first_alerted_at": "2026-12-23T21:46:50.803093+00:00"
+  },
+  "cce8fd7c00f76e33": {
+    "title": "<a href=\"https://freellm.net/models/mistral-ai/mistral-large-3/\" target=\"_blank\" rel=\"noopener\"><code>mistral-large-3</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/mistral-large-3/\"",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550350+00:00",
+    "first_alerted_at": "2026-12-23T21:46:52.014286+00:00"
+  },
+  "04e40be8563d9450": {
+    "title": "<a href=\"https://freellm.net/models/mistral-ai/ministral-3-8b/\" target=\"_blank\" rel=\"noopener\"><code>ministral-3-8b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/mistral-ai/ministral-3-8b/\"",
+    "provider": "Mistral",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550365+00:00",
+    "first_alerted_at": "2026-12-23T21:46:53.220383+00:00"
+  },
+  "c0f0a20301f61507": {
+    "title": "<a href=\"https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/\" target=\"_blank\" rel=\"noopener\"><code>openai/gpt-oss-safeguard-20b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-safeguard-20b-2/\"",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550389+00:00",
+    "first_alerted_at": "2026-12-23T21:46:54.412096+00:00"
+  },
+  "944f73b4e149fb65": {
+    "title": "<a href=\"https://freellm.net/models/groq/openai-gpt-oss-20b-2/\" target=\"_blank\" rel=\"noopener\"><code>openai/gpt-oss-20b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-20b-2/\"",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550405+00:00",
+    "first_alerted_at": "2026-12-23T21:46:55.603214+00:00"
+  },
+  "c2f8f7e598e54ce1": {
+    "title": "<a href=\"https://freellm.net/models/groq/openai-gpt-oss-120b-2/\" target=\"_blank\" rel=\"noopener\"><code>openai/gpt-oss-120b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/openai-gpt-oss-120b-2/\"",
+    "provider": "OpenAI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550420+00:00",
+    "first_alerted_at": "2026-12-23T21:46:56.828306+00:00"
+  },
+  "45dffc620c52e6f4": {
+    "title": "<a href=\"https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-22m/\" target=\"_blank\" rel=\"noopener\"><code>meta-llama/llama-prompt-guard-2-22m</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-22m/\"",
+    "provider": "Groq",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550438+00:00",
+    "first_alerted_at": "2026-12-23T21:46:58.040453+00:00"
+  },
+  "d271f0af06d5b596": {
+    "title": "<a href=\"https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-86m/\" target=\"_blank\" rel=\"noopener\"><code>meta-llama/llama-prompt-guard-2-86m</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/groq/meta-llama%2Fllama-prompt-guard-2-86m/\"",
+    "provider": "Groq",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550454+00:00",
+    "first_alerted_at": "2026-12-23T21:46:59.246567+00:00"
+  },
+  "ccce115b7b836f39": {
+    "title": "NVIDIA NIM#nvidia-nim Free API / Developer Tier",
+    "url": "https://build.nvidia.com/settings/api-keys\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548571+00:00",
+    "first_alerted_at": "2026-12-23T21:47:00.446559+00:00"
+  },
+  "3ff81c56f1382cd7": {
+    "title": "ModelScope#modelscope Free API / Developer Tier",
+    "url": "https://modelscope.cn/my/myaccesstoken\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548694+00:00",
+    "first_alerted_at": "2026-12-23T21:47:01.656155+00:00"
+  },
+  "6738dac6cf84b484": {
+    "title": "OpenCode Zen#opencode-zen Free API / Developer Tier",
+    "url": "https://opencode.ai/auth\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548768+00:00",
+    "first_alerted_at": "2026-12-23T21:47:02.852845+00:00"
+  },
+  "0009010bd9c93f2e": {
+    "title": "Kilo Code#kilo-code Free API / Developer Tier",
+    "url": "https://app.kilo.ai/profile\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548791+00:00",
+    "first_alerted_at": "2026-12-23T21:47:04.048882+00:00"
+  },
+  "50baf10aa8847eb4": {
+    "title": "Cohere#cohere Free API / Developer Tier",
+    "url": "https://dashboard.cohere.com/api-keys\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548870+00:00",
+    "first_alerted_at": "2026-12-23T21:47:05.251444+00:00"
+  },
+  "154d36f16d53bfd7": {
+    "title": "OVHcloud AI Endpoints#ovhcloud-ai-endpoints Free API / Developer Tier",
+    "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548923+00:00",
+    "first_alerted_at": "2026-12-23T21:47:06.451509+00:00"
+  },
+  "50f8d489c8ea0bc9": {
+    "title": "Agnes AI#agnes-ai Free API / Developer Tier",
+    "url": "https://platform.agnes-ai.com/settings/apiKeys\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548939+00:00",
+    "first_alerted_at": "2026-12-23T21:47:07.663254+00:00"
+  },
+  "046d9413359ef648": {
+    "title": "Aion Labs#aion-labs Free API / Developer Tier",
+    "url": "https://www.aionlabs.ai/app/api-keys/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548955+00:00",
+    "first_alerted_at": "2026-12-23T21:47:09.049086+00:00"
+  },
+  "c54e42a38c1c3418": {
+    "title": "Gonka Broker#gonka-broker Free API / Developer Tier",
+    "url": "https://app.gonkabroker.com/signup\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548974+00:00",
+    "first_alerted_at": "2026-12-23T21:47:10.248608+00:00"
+  },
+  "67841cc9b9c9e8c6": {
+    "title": "Z AI Zhipu AI#z-ai-zhipu-ai Free API / Developer Tier",
+    "url": "https://open.bigmodel.cn/usercenter/apikeys\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.548993+00:00",
+    "first_alerted_at": "2026-12-23T21:47:11.446587+00:00"
+  },
+  "87681d388c735720": {
+    "title": "Chutes.ai#chutesai Free API / Developer Tier",
+    "url": "https://chutes.ai/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549010+00:00",
+    "first_alerted_at": "2026-12-23T21:47:12.701325+00:00"
+  },
+  "b28ae49de4756265": {
+    "title": "Glhf.chat#glhfchat Free API / Developer Tier",
+    "url": "https://glhf.chat/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549025+00:00",
+    "first_alerted_at": "2026-12-23T21:47:13.953552+00:00"
+  },
+  "30656dbe38c1aba7": {
+    "title": "Grok xAI#grok-xai Free API / Developer Tier",
+    "url": "https://console.x.ai/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549040+00:00",
+    "first_alerted_at": "2026-12-23T21:47:15.152263+00:00"
+  },
+  "8957e908a37db901": {
+    "title": "Ollama Cloud#ollama-cloud Free API / Developer Tier",
+    "url": "https://ollama.com/settings/keys\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549055+00:00",
+    "first_alerted_at": "2026-12-23T21:47:16.434772+00:00"
+  },
+  "ff4081350b6b58eb": {
+    "title": "SiliconFlow#siliconflow Free API / Developer Tier",
+    "url": "https://cloud.siliconflow.cn/account/ak\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549070+00:00",
+    "first_alerted_at": "2026-12-23T21:47:17.636019+00:00"
+  },
+  "8a0f21a0e4424a5e": {
+    "title": "<a href=\"https://freellm.net/models/cohere/command-r7b-arabic/\" target=\"_blank\" rel=\"noopener\"><code>command-r7b-arabic</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-r7b-arabic/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549379+00:00",
+    "first_alerted_at": "2026-12-23T21:47:18.838132+00:00"
+  },
+  "d522a8bdd7ce49ef": {
+    "title": "<a href=\"https://freellm.net/models/cohere/command-r/\" target=\"_blank\" rel=\"noopener\"><code>command-r</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-r/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549396+00:00",
+    "first_alerted_at": "2026-12-23T21:47:20.035884+00:00"
+  },
+  "0650a1eba9e21efc": {
+    "title": "<a href=\"https://freellm.net/models/cohere/command-r7b/\" target=\"_blank\" rel=\"noopener\"><code>command-r7b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-r7b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549414+00:00",
+    "first_alerted_at": "2026-12-23T21:47:21.241782+00:00"
+  },
+  "403f58bb4eb39649": {
+    "title": "<a href=\"https://freellm.net/models/cohere/command-a-218b/\" target=\"_blank\" rel=\"noopener\"><code>command-a-218b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-a-218b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549432+00:00",
+    "first_alerted_at": "2026-12-23T21:47:22.434143+00:00"
+  },
+  "965038c8c839bf12": {
+    "title": "<a href=\"https://freellm.net/models/cohere/command-a-111b/\" target=\"_blank\" rel=\"noopener\"><code>command-a-111b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cohere/command-a-111b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549448+00:00",
+    "first_alerted_at": "2026-12-23T21:47:23.624914+00:00"
+  },
+  "b7fa160d16d3fa8c": {
+    "title": "<a href=\"https://freellm.net/models/aion-labs/aion-labs-aion-3-0-mini/\" target=\"_blank\" rel=\"noopener\"><code>aion-labs/aion-3.0-mini</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-3-0-mini/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549472+00:00",
+    "first_alerted_at": "2026-12-23T21:47:24.820641+00:00"
+  },
+  "9034ed75ddfa89d6": {
+    "title": "<a href=\"https://freellm.net/models/aion-labs/aion-labs-aion-3-0/\" target=\"_blank\" rel=\"noopener\"><code>aion-labs/aion-3.0</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-3-0/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549488+00:00",
+    "first_alerted_at": "2026-12-23T21:47:26.033492+00:00"
+  },
+  "1bd80ff93bfbeb7a": {
+    "title": "<a href=\"https://freellm.net/models/aion-labs/aion-labs-aion-2-0/\" target=\"_blank\" rel=\"noopener\"><code>aion-labs/aion-2.0</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-2-0/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549504+00:00",
+    "first_alerted_at": "2026-12-23T21:47:27.246816+00:00"
+  },
+  "aba418eafef8c749": {
+    "title": "<a href=\"https://freellm.net/models/aion-labs/aion-labs-aion-rp-llama-3-1-8b/\" target=\"_blank\" rel=\"noopener\"><code>aion-labs/aion-rp-llama-3.1-8b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/aion-labs/aion-labs-aion-rp-llama-3-1-8b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549519+00:00",
+    "first_alerted_at": "2026-12-23T21:47:28.446207+00:00"
+  },
+  "79015fd97fee9100": {
+    "title": "<a href=\"https://freellm.net/models/z-ai-zhipu-ai/glm-4-7-flash/\" target=\"_blank\" rel=\"noopener\"><code>glm-4.7-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-7-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549543+00:00",
+    "first_alerted_at": "2026-12-23T21:47:29.663981+00:00"
+  },
+  "a44d853bf9294e3a": {
+    "title": "<a href=\"https://freellm.net/models/z-ai-zhipu-ai/glm-4-6v-flash/\" target=\"_blank\" rel=\"noopener\"><code>glm-4.6v-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-6v-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549558+00:00",
+    "first_alerted_at": "2026-12-23T21:47:30.873690+00:00"
+  },
+  "9cfca41ce982a35c": {
+    "title": "<a href=\"https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/\" target=\"_blank\" rel=\"noopener\"><code>glm-4.5-air</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-air/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549575+00:00",
+    "first_alerted_at": "2026-12-23T21:47:32.063245+00:00"
+  },
+  "a61464150c6da12a": {
+    "title": "<a href=\"https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash/\" target=\"_blank\" rel=\"noopener\"><code>glm-4.5-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/z-ai-zhipu-ai/glm-4-5-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549590+00:00",
+    "first_alerted_at": "2026-12-23T21:47:33.285227+00:00"
+  },
+  "e1b6f08550152456": {
+    "title": "<a href=\"https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/\" target=\"_blank\" rel=\"noopener\"><code>z-ai/glm-5.3-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/z-ai-glm-5-3-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549652+00:00",
+    "first_alerted_at": "2026-12-23T21:47:34.508558+00:00"
+  },
+  "0c30cb5a60d2238b": {
+    "title": "<a href=\"https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/\" target=\"_blank\" rel=\"noopener\"><code>poolside/laguna-xs-2.1</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/poolside-laguna-xs-2-1/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549671+00:00",
+    "first_alerted_at": "2026-12-23T21:47:35.716627+00:00"
+  },
+  "8a402266e0692891": {
+    "title": "<a href=\"https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/\" target=\"_blank\" rel=\"noopener\"><code>moonshotai/kimi-k3.1-pro</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/moonshotai-kimi-k3-1-pro/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549687+00:00",
+    "first_alerted_at": "2026-12-23T21:47:36.904473+00:00"
+  },
+  "abf65bbb283a4ec5": {
+    "title": "<a href=\"https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/\" target=\"_blank\" rel=\"noopener\"><code>nvidia/nemotron-3.5-embed-8b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-8b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549703+00:00",
+    "first_alerted_at": "2026-12-23T21:47:38.120906+00:00"
+  },
+  "2fc6069895f9904f": {
+    "title": "<a href=\"https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2/\" target=\"_blank\" rel=\"noopener\"><code>nvidia/llama-nemotron-embed-vl-1b-v2</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-llama-nemotron-embed-vl-1b-v2/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549720+00:00",
+    "first_alerted_at": "2026-12-23T21:47:39.332048+00:00"
+  },
+  "877b30c3a4b1153a": {
+    "title": "<a href=\"https://freellm.net/models/modelscope/deepseek-ai%2FDeepSeek-V4.1-Flash/\" target=\"_blank\" rel=\"noopener\"><code>deepseek-ai/DeepSeek-V4.1-Flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/deepseek-ai%2FDeepSeek-V4.1-Flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549744+00:00",
+    "first_alerted_at": "2026-12-23T21:47:40.540733+00:00"
+  },
+  "69ee925f798f3fd2": {
+    "title": "<a href=\"https://freellm.net/models/modelscope/nex-agi%2FNex-N2.5-mini/\" target=\"_blank\" rel=\"noopener\"><code>nex-agi/Nex-N2.5-mini</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/nex-agi%2FNex-N2.5-mini/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549761+00:00",
+    "first_alerted_at": "2026-12-23T21:47:42.362061+00:00"
+  },
+  "a2a1388655f8b243": {
+    "title": "<a href=\"https://freellm.net/models/modelscope/nex-agi%2FNex-N2.5-Pro/\" target=\"_blank\" rel=\"noopener\"><code>nex-agi/Nex-N2.5-Pro</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/nex-agi%2FNex-N2.5-Pro/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549779+00:00",
+    "first_alerted_at": "2026-12-23T21:47:43.593379+00:00"
+  },
+  "1853b9fd2c83ac92": {
+    "title": "<a href=\"https://freellm.net/models/modelscope/Qwen%2FQwen3.8-Flash-Next/\" target=\"_blank\" rel=\"noopener\"><code>Qwen/Qwen3.8-Flash-Next</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/Qwen%2FQwen3.8-Flash-Next/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549807+00:00",
+    "first_alerted_at": "2026-12-23T21:47:44.788465+00:00"
+  },
+  "0d170decd959f4a5": {
+    "title": "<a href=\"https://freellm.net/models/modelscope/early-access%2FEA-29B-A4B/\" target=\"_blank\" rel=\"noopener\"><code>early-access/EA-29B-A4B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/modelscope/early-access%2FEA-29B-A4B/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549831+00:00",
+    "first_alerted_at": "2026-12-23T21:47:46.003917+00:00"
+  },
+  "0a90d01a23afb56f": {
+    "title": "<a href=\"https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1017/\" target=\"_blank\" rel=\"noopener\"><code>@cf/deepseek-ai/deepseek-v4.1-flash-1017</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1017/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549935+00:00",
+    "first_alerted_at": "2026-12-23T21:47:47.219379+00:00"
+  },
+  "605f5e17bf34a42a": {
+    "title": "<a href=\"https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/\" target=\"_blank\" rel=\"noopener\"><code>@cf/deepseek-ai/deepseek-v4.1-flash-1214</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdeepseek-ai%2Fdeepseek-v4.1-flash-1214/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549953+00:00",
+    "first_alerted_at": "2026-12-23T21:47:48.432178+00:00"
+  },
+  "b5c91a4342827816": {
+    "title": "<a href=\"https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fthinkingmachines%2Finkling-2-small/\" target=\"_blank\" rel=\"noopener\"><code>@cf/thinkingmachines/inkling-2-small</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fthinkingmachines%2Finkling-2-small/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549969+00:00",
+    "first_alerted_at": "2026-12-23T21:47:49.624280+00:00"
+  },
+  "fd53914ed7f499dc": {
+    "title": "<a href=\"https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fzai-org%2Fglm-5.3/\" target=\"_blank\" rel=\"noopener\"><code>@cf/zai-org/glm-5.3</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fzai-org%2Fglm-5.3/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.549985+00:00",
+    "first_alerted_at": "2026-12-23T21:47:50.839900+00:00"
+  },
+  "8ce325e99ae32e38": {
+    "title": "<a href=\"https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdaily-co%2Fphonellm-mini-alpha-2/\" target=\"_blank\" rel=\"noopener\"><code>@cf/daily-co/phonellm-mini-alpha-2</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/cloudflare-workers-ai/%40cf%2Fdaily-co%2Fphonellm-mini-alpha-2/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550002+00:00",
+    "first_alerted_at": "2026-12-23T21:47:52.113223+00:00"
+  },
+  "1e6370c7a8530a43": {
+    "title": "<a href=\"https://freellm.net/models/opencode/flint-v1-1-free/\" target=\"_blank\" rel=\"noopener\"><code>flint-v1.1-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/flint-v1-1-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550025+00:00",
+    "first_alerted_at": "2026-12-23T21:47:53.312375+00:00"
+  },
+  "7457113560935c2a": {
+    "title": "<a href=\"https://freellm.net/models/opencode/muse-ember-1-1-free/\" target=\"_blank\" rel=\"noopener\"><code>muse-ember-1.1-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/muse-ember-1-1-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550046+00:00",
+    "first_alerted_at": "2026-12-23T21:47:54.535243+00:00"
+  },
+  "008f81cb92e2cb32": {
+    "title": "<a href=\"https://freellm.net/models/opencode/mimo-v2-6-flash-free/\" target=\"_blank\" rel=\"noopener\"><code>mimo-v2.6-flash-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/mimo-v2-6-flash-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550062+00:00",
+    "first_alerted_at": "2026-12-23T21:47:55.749598+00:00"
+  },
+  "7b3c0719b0bad2cf": {
+    "title": "<a href=\"https://freellm.net/models/opencode/deepseek-v4-1-flash-free/\" target=\"_blank\" rel=\"noopener\"><code>deepseek-v4.1-flash-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/deepseek-v4-1-flash-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550080+00:00",
+    "first_alerted_at": "2026-12-23T21:47:56.964681+00:00"
+  },
+  "0d22b58af37496b9": {
+    "title": "<a href=\"https://freellm.net/models/opencode/iceman-free/\" target=\"_blank\" rel=\"noopener\"><code>iceman-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/iceman-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550095+00:00",
+    "first_alerted_at": "2026-12-23T21:47:58.181393+00:00"
+  },
+  "f45bdfb92bc403f5": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/recursive-flint-v1-0-free/\" target=\"_blank\" rel=\"noopener\"><code>recursive/flint-v1.0:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/recursive-flint-v1-0-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550119+00:00",
+    "first_alerted_at": "2026-12-23T21:47:59.386283+00:00"
+  },
+  "8f19d4e41914eefc": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free/\" target=\"_blank\" rel=\"noopener\"><code>xingchen-agi/xing4.0-29b-a4b:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/xingchen-agi-xing4-0-29b-a4b-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550136+00:00",
+    "first_alerted_at": "2026-12-23T21:48:00.609004+00:00"
+  },
+  "5678afc7d6dfebcd": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free/\" target=\"_blank\" rel=\"noopener\"><code>nvidia/nemotron-3.5-super-vl:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/nvidia-nemotron-3-5-super-vl-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550153+00:00",
+    "first_alerted_at": "2026-12-23T21:48:01.812896+00:00"
+  },
+  "3048a35e2bf106b0": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/stealth-glyph-cluster/\" target=\"_blank\" rel=\"noopener\"><code>stealth/glyph-cluster</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/stealth-glyph-cluster/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550169+00:00",
+    "first_alerted_at": "2026-12-23T21:48:03.024813+00:00"
+  },
+  "afa224a910faf98c": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free/\" target=\"_blank\" rel=\"noopener\"><code>dots-studio/dots-3-note-preview:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/dots-studio-dots-3-note-preview-free/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550186+00:00",
+    "first_alerted_at": "2026-12-23T21:48:04.232914+00:00"
+  },
+  "453765c0d16c291a": {
+    "title": "<a href=\"https://freellm.net/models/llm7-io/GLM-5.3-Flash/\" target=\"_blank\" rel=\"noopener\"><code>glm-5.3-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/GLM-5.3-Flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550208+00:00",
+    "first_alerted_at": "2026-12-23T21:48:05.438531+00:00"
+  },
+  "e699d3de06c8e5b8": {
+    "title": "<a href=\"https://freellm.net/models/llm7-io/deepseek-v4-pro/\" target=\"_blank\" rel=\"noopener\"><code>deepseek-v4-pro</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/deepseek-v4-pro/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550224+00:00",
+    "first_alerted_at": "2026-12-23T21:48:06.634423+00:00"
+  },
+  "7796fb02d781fd09": {
+    "title": "<a href=\"https://freellm.net/models/llm7-io/glm-5.2/\" target=\"_blank\" rel=\"noopener\"><code>glm-5.2</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/glm-5.2/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550256+00:00",
+    "first_alerted_at": "2026-12-23T21:48:07.836279+00:00"
+  },
+  "820f135981e5d7ea": {
+    "title": "<a href=\"https://freellm.net/models/llm7-io/minimax-m3/\" target=\"_blank\" rel=\"noopener\"><code>minimax-m3</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/llm7-io/minimax-m3/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550270+00:00",
+    "first_alerted_at": "2026-12-23T21:48:09.049181+00:00"
+  },
+  "387f6dca6ab022f3": {
+    "title": "<a href=\"https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-8-27b/\" target=\"_blank\" rel=\"noopener\"><code>qwen3.8-27b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-8-27b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550476+00:00",
+    "first_alerted_at": "2026-12-23T21:48:10.247832+00:00"
+  },
+  "b6bc7078bf5cb20d": {
+    "title": "<a href=\"https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-6-27b/\" target=\"_blank\" rel=\"noopener\"><code>qwen3.6-27b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-6-27b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550569+00:00",
+    "first_alerted_at": "2026-12-23T21:48:11.447665+00:00"
+  },
+  "8884e5dcfe334892": {
+    "title": "<a href=\"https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-9b/\" target=\"_blank\" rel=\"noopener\"><code>qwen3.5-9b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-9b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550586+00:00",
+    "first_alerted_at": "2026-12-23T21:48:12.644873+00:00"
+  },
+  "3ac89d38237f6dcf": {
+    "title": "<a href=\"https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-397b-a17b/\" target=\"_blank\" rel=\"noopener\"><code>qwen3.5-397b-a17b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/qwen3-5-397b-a17b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550603+00:00",
+    "first_alerted_at": "2026-12-23T21:48:13.846957+00:00"
+  },
+  "ac711c8e569e31c8": {
+    "title": "<a href=\"https://freellm.net/models/ovhcloud-ai-endpoints/gpt-oss-120b/\" target=\"_blank\" rel=\"noopener\"><code>gpt-oss-120b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ovhcloud-ai-endpoints/gpt-oss-120b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550620+00:00",
+    "first_alerted_at": "2026-12-23T21:48:15.164412+00:00"
+  },
+  "b80257f47cbcb8af": {
+    "title": "<a href=\"https://freellm.net/models/agnes-ai/agnes-video-2.5-flash/\" target=\"_blank\" rel=\"noopener\"><code>agnes-video-2.5-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-video-2.5-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550644+00:00",
+    "first_alerted_at": "2026-12-23T21:48:16.359679+00:00"
+  },
+  "fb15d0848f9513c2": {
+    "title": "<a href=\"https://freellm.net/models/agnes-ai/agnes-3.0-flash/\" target=\"_blank\" rel=\"noopener\"><code>agnes-3.0-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-3.0-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550660+00:00",
+    "first_alerted_at": "2026-12-23T21:48:17.557052+00:00"
+  },
+  "27599c3356a74753": {
+    "title": "<a href=\"https://freellm.net/models/agnes-ai/agnes-2.5-flash/\" target=\"_blank\" rel=\"noopener\"><code>agnes-2.5-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-2.5-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550676+00:00",
+    "first_alerted_at": "2026-12-23T21:48:18.765841+00:00"
+  },
+  "392de8665da9c214": {
+    "title": "<a href=\"https://freellm.net/models/agnes-ai/agnes-image-2.1-flash/\" target=\"_blank\" rel=\"noopener\"><code>agnes-image-2.1-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-image-2.1-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550691+00:00",
+    "first_alerted_at": "2026-12-23T21:48:19.973888+00:00"
+  },
+  "2f7f22715b4460e1": {
+    "title": "<a href=\"https://freellm.net/models/agnes-ai/agnes-image-2.0-flash/\" target=\"_blank\" rel=\"noopener\"><code>agnes-image-2.0-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-image-2.0-flash/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550707+00:00",
+    "first_alerted_at": "2026-12-23T21:48:21.179719+00:00"
+  },
+  "37be6e42f204a977": {
+    "title": "<a href=\"https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1/\" target=\"_blank\" rel=\"noopener\"><code>deepseek-ai/DeepSeek-R1</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/chutes-ai/deepseek-ai-deepseek-r1/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550819+00:00",
+    "first_alerted_at": "2026-12-23T21:51:22.033126+00:00"
+  },
+  "105ea1ad462579ac": {
+    "title": "<a href=\"https://freellm.net/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/\" target=\"_blank\" rel=\"noopener\"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/chutes-ai/meta-llama-meta-llama-3-1-70b-instruct/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550845+00:00",
+    "first_alerted_at": "2026-12-23T21:51:23.236455+00:00"
+  },
+  "98bed98d121031ee": {
+    "title": "<a href=\"https://freellm.net/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2/\" target=\"_blank\" rel=\"noopener\"><code>meta-llama/Meta-Llama-3.1-70B-Instruct</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/glhf-chat/meta-llama-meta-llama-3-1-70b-instruct-2/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550874+00:00",
+    "first_alerted_at": "2026-12-23T21:51:24.445780+00:00"
+  },
+  "4e8c19b7142fd8e9": {
+    "title": "<a href=\"https://freellm.net/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1/\" target=\"_blank\" rel=\"noopener\"><code>mistralai/Mixtral-8x7B-Instruct-v0.1</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/glhf-chat/mistralai-mixtral-8x7b-instruct-v0-1/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550892+00:00",
+    "first_alerted_at": "2026-12-23T21:51:25.639794+00:00"
+  },
+  "7188a42b3b9c3568": {
+    "title": "<a href=\"https://freellm.net/models/ollama-cloud/deepseek-v4-pro/\" target=\"_blank\" rel=\"noopener\"><code>deepseek-v4-pro:0813</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ollama-cloud/deepseek-v4-pro/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550915+00:00",
+    "first_alerted_at": "2026-12-23T21:51:26.848201+00:00"
+  },
+  "ee70735aa61e000b": {
+    "title": "<a href=\"https://freellm.net/models/ollama-cloud/minimax-m3/\" target=\"_blank\" rel=\"noopener\"><code>minimax-m3</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/ollama-cloud/minimax-m3/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550932+00:00",
+    "first_alerted_at": "2026-12-23T21:51:28.707255+00:00"
+  },
+  "85998f4c925ef50a": {
+    "title": "<a href=\"https://freellm.net/models/siliconflow/tencent-hunyuan-mt-7b/\" target=\"_blank\" rel=\"noopener\"><code>tencent/Hunyuan-MT-7B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/siliconflow/tencent-hunyuan-mt-7b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550955+00:00",
+    "first_alerted_at": "2026-12-23T21:51:29.909315+00:00"
+  },
+  "546962599c418ddf": {
+    "title": "<a href=\"https://freellm.net/models/siliconflow/xingchenagi-xing4-0-29b/\" target=\"_blank\" rel=\"noopener\"><code>XingChenAGI/Xing4.0-29B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/siliconflow/xingchenagi-xing4-0-29b/\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T21:46:14.550974+00:00",
+    "first_alerted_at": "2026-12-23T21:51:31.096551+00:00"
   }
 }
