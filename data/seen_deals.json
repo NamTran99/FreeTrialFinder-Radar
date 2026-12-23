@@ -21265,5 +21265,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-23T09:04:26+00:00",
     "first_alerted_at": "2026-12-23T09:39:50.258114+00:00"
+  },
+  "ccf2520e0bd7a9d1": {
+    "title": "Show HN: Wavespace – A web-based music-making platform written by hand",
+    "url": "https://wavespace.mondobe.com/",
+    "provider": "OpenAI",
+    "score": 50,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T16:28:03+00:00",
+    "first_alerted_at": "2026-12-23T16:56:44.632496+00:00"
   }
 }
