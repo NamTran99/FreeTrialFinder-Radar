@@ -940,5 +940,23 @@
     "source": "V2EX Latest (13💬)",
     "score": 100,
     "discovered_at": "2026-12-24T09:03:49.479408+00:00"
+  },
+  "https://www.v2ex.com/t/1267373": {
+    "title": "给 Vale Free Drive 做了个网页版上手指南，先解决上车后按 W 没反应的问题",
+    "source": "V2EX Latest (0💬)",
+    "score": 85,
+    "discovered_at": "2026-12-24T16:41:11.194279+00:00"
+  },
+  "https://github.com/Cloud-Cad-Ai/solidedge-mcp": {
+    "title": "Cloud-Cad-Ai/solidedge-mcp: Local MCP server that lets Claude, Cursor and Codex build, inspect and automate parts in SolidEdge. Windows x6",
+    "source": "GitHub Repo (⭐0)",
+    "score": 85,
+    "discovered_at": "2026-12-24T16:41:11.194543+00:00"
+  },
+  "https://github.com/Cloud-Cad-Ai/inventor-mcp": {
+    "title": "Cloud-Cad-Ai/inventor-mcp: Local MCP server that lets Claude, Cursor and Codex build, inspect and automate parts in Inventor. Windows x64",
+    "source": "GitHub Repo (⭐0)",
+    "score": 85,
+    "discovered_at": "2026-12-24T16:41:11.194578+00:00"
   }
 }

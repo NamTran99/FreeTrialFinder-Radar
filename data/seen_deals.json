@@ -22246,5 +22246,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-23T21:46:14.550974+00:00",
     "first_alerted_at": "2026-12-23T21:51:31.096551+00:00"
+  },
+  "27f7890ca6a3cd48": {
+    "title": "Anthropic API credits for Claude Max subscriptions monthly - Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQzB5c3M4bXpDTGlLVnhqSE9VSTRJMHZ0Y2QwZVdMVmo5dTZHYUVMR3RVR0piUm05eGI2ZWNXYkRkQjZBdkRzOUNOV0NhcjZmNXFRZjlINEtYSlI5MGdISU1OR1pPd2dpc3dQRktlQUgzWkVGX2VfTlgxNnZPeUZpOU5vQU5ZQ2oyTXp5SjY4YUxnZ0NE?oc=5",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-23T13:50:06+00:00",
+    "first_alerted_at": "2026-12-24T16:41:08.115165+00:00"
   }
 }
