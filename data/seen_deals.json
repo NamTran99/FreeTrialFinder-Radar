@@ -22255,5 +22255,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-23T13:50:06+00:00",
     "first_alerted_at": "2026-12-24T16:41:08.115165+00:00"
+  },
+  "e0be3ac2a70c6ed2": {
+    "title": "Show HN: Stylus – agentic vector graphics editor",
+    "url": "https://stylus.dev/",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-24T16:58:31+00:00",
+    "first_alerted_at": "2026-12-24T21:44:07.385249+00:00"
+  },
+  "ae44a6e856f4f5ad": {
+    "title": "AI finds Arbitrary Code Execution in NES Super Mario Bros (sub-1 min credits)",
+    "url": "https://twitter.com/MikolaLysenko/status/2136069235290055025",
+    "provider": "General AI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-24T16:50:12+00:00",
+    "first_alerted_at": "2026-12-24T21:44:08.466898+00:00"
   }
 }
