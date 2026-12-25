@@ -22273,5 +22273,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-24T16:50:12+00:00",
     "first_alerted_at": "2026-12-24T21:44:08.466898+00:00"
+  },
+  "133f3c9693a2a4ab": {
+    "title": "Ask HN: What have you made with Claude this week?",
+    "url": "https://news.ycombinator.com/item?id=51043990",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-24T23:10:42+00:00",
+    "first_alerted_at": "2026-12-25T01:58:49.653169+00:00"
   }
 }
