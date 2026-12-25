@@ -23119,5 +23119,113 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-25T16:05:23.105295+00:00",
     "first_alerted_at": "2026-12-25T16:07:42.974395+00:00"
+  },
+  "923a74af891425d0": {
+    "title": "<a href=\"https://freellm.net/models/amd/glm-5-3-flash\" target=\"_blank\" rel=\"noopener\"><code>GLM-5.3-Flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/glm-5-3-flash\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.525518+00:00",
+    "first_alerted_at": "2026-12-25T21:24:42.730974+00:00"
+  },
+  "74fcee595e3d5ccc": {
+    "title": "<a href=\"https://freellm.net/models/amd/minicpm-v-4-7-1b\" target=\"_blank\" rel=\"noopener\"><code>MiniCPM-V-4.7-1B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/minicpm-v-4-7-1b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.525557+00:00",
+    "first_alerted_at": "2026-12-25T21:24:43.895293+00:00"
+  },
+  "bf9246fb1b2bd323": {
+    "title": "<a href=\"https://freellm.net/models/amd/qwen3-8-flash-next\" target=\"_blank\" rel=\"noopener\"><code>Qwen3.8-Flash-Next</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/qwen3-8-flash-next\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.525589+00:00",
+    "first_alerted_at": "2026-12-25T21:24:45.083064+00:00"
+  },
+  "51693db9dd65ce5f": {
+    "title": "<a href=\"https://freellm.net/models/amd/deepseek-v4-flash-vision-exp\" target=\"_blank\" rel=\"noopener\"><code>DeepSeek-V4-Flash-Vision-Exp</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/deepseek-v4-flash-vision-exp\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.525619+00:00",
+    "first_alerted_at": "2026-12-25T21:24:46.278767+00:00"
+  },
+  "1dd9e8db859ca1c9": {
+    "title": "<a href=\"https://freellm.net/models/amd/qwen4-35b-a3b\" target=\"_blank\" rel=\"noopener\"><code>Qwen4-35B-A3B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/qwen4-35b-a3b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.525649+00:00",
+    "first_alerted_at": "2026-12-25T21:24:47.433601+00:00"
+  },
+  "1613fae80e4dc4a0": {
+    "title": "I built a guide to finding $1,500 in AI API credit opportunities",
+    "url": "https://freeapiaccess.com/",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T20:36:18+00:00",
+    "first_alerted_at": "2026-12-25T21:24:48.626421+00:00"
+  },
+  "922981ba845d3999": {
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "url": "https://github.com/ErikHellman/kiri/",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T17:15:56+00:00",
+    "first_alerted_at": "2026-12-25T21:24:49.800255+00:00"
+  },
+  "80500c4933a09b7d": {
+    "title": "ModelScope#modelscope <sub>CN/Global</sub> Free API / Developer Tier",
+    "url": "https://modelscope.ai/my/myaccesstoken\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.522628+00:00",
+    "first_alerted_at": "2026-12-25T21:24:51.005008+00:00"
+  },
+  "3d3747a689bc2d25": {
+    "title": "AMD Radeon Cloud#amd-radeon-cloud <sub>CN</sub> Free API / Developer Tier",
+    "url": "https://developer.amd.com.cn/radeon/tokenfactory\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.522895+00:00",
+    "first_alerted_at": "2026-12-25T21:24:52.170213+00:00"
+  },
+  "d220dac35c34c977": {
+    "title": "SiliconFlow#siliconflow <sub>CN/Global</sub> Free API / Developer Tier",
+    "url": "https://cloud.siliconflow.com/account/ak\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T21:24:36.523360+00:00",
+    "first_alerted_at": "2026-12-25T21:24:53.360931+00:00"
+  },
+  "7497e375c926fb90": {
+    "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+    "url": "https://news.ycombinator.com/item?id=51050933",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T16:17:03+00:00",
+    "first_alerted_at": "2026-12-25T21:24:54.509414+00:00"
+  },
+  "98f72cdfed67783e": {
+    "title": "Show HN: Coding with local model on 16GB MacBook (Qwen4 in VisualJJ)",
+    "url": "https://news.ycombinator.com/item?id=51051134",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T16:37:16+00:00",
+    "first_alerted_at": "2026-12-25T21:24:55.683101+00:00"
   }
 }
