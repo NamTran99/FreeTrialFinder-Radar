@@ -23299,5 +23299,50 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-26T14:33:48.315801+00:00",
     "first_alerted_at": "2026-12-26T14:34:01.243415+00:00"
+  },
+  "35f8acfc96720498": {
+    "title": "<a href=\"https://freellm.net/models/amd/minicpm-v-4-7-35b-a3b\" target=\"_blank\" rel=\"noopener\"><code>MiniCPM-V-4.7-35B-A3B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/minicpm-v-4-7-35b-a3b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:25:48.354241+00:00",
+    "first_alerted_at": "2026-12-27T16:25:52.857288+00:00"
+  },
+  "4a8c737dfa995c50": {
+    "title": "<a href=\"https://freellm.net/models/amd/hy4-1-flash\" target=\"_blank\" rel=\"noopener\"><code>Hy4.1-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/hy4-1-flash\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:25:48.354268+00:00",
+    "first_alerted_at": "2026-12-27T16:25:53.911436+00:00"
+  },
+  "b61b1b6103b18cc5": {
+    "title": "<a href=\"https://freellm.net/models/amd/muse-glimmer-1-5-30b\" target=\"_blank\" rel=\"noopener\"><code>Muse-Glimmer-1.5-30B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/muse-glimmer-1-5-30b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:25:48.354294+00:00",
+    "first_alerted_at": "2026-12-27T16:25:54.991459+00:00"
+  },
+  "a0d69c0756f00ff2": {
+    "title": "<a href=\"https://freellm.net/models/amd/rocm-handbook-27b\" target=\"_blank\" rel=\"noopener\"><code>ROCm-Handbook-27B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/rocm-handbook-27b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:25:48.354321+00:00",
+    "first_alerted_at": "2026-12-27T16:25:56.157370+00:00"
+  },
+  "ff410070de4768d5": {
+    "title": "<a href=\"https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b\" target=\"_blank\" rel=\"noopener\"><code>nvidia/nemotron-3.5-embed-1b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/nvidia-nim/nvidia-nemotron-3-5-embed-1b\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-27T16:25:48.353427+00:00",
+    "first_alerted_at": "2026-12-27T16:25:57.243568+00:00"
   }
 }
