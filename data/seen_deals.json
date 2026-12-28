@@ -23344,5 +23344,32 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-27T16:25:48.353427+00:00",
     "first_alerted_at": "2026-12-27T16:25:57.243568+00:00"
+  },
+  "8125a389d6e2f26f": {
+    "title": "<a href=\"https://freellm.net/models/amd/qwen3-embedding-8b\" target=\"_blank\" rel=\"noopener\"><code>Qwen3-Embedding-8B</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/amd/qwen3-embedding-8b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T17:59:22.886047+00:00",
+    "first_alerted_at": "2026-12-28T17:59:28.220259+00:00"
+  },
+  "de53eb772a812aaf": {
+    "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://news.ycombinator.com/item?id=51083576",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T08:02:03+00:00",
+    "first_alerted_at": "2026-12-28T17:59:29.315946+00:00"
+  },
+  "cb4497c4622f8156": {
+    "title": "XQc Says $100,000 In OpenAI Credits Came With No Agreement - Net Influencer",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdkhNUFVaenJlS0VOMkRZa3FUQUhpUXJHWXBEZFMtdTlNRnZVT0dQb21lM00xTnl0SENCbFJ1WnF0RGJhR095LW9RS1FMbEVkRV9nNnN0d0h3UDdwamRRU1M1eGZoei10ZkNmOFAyblgtMC1VUEhPNi1wMm4xLVBrTzJFX0EtU1BvVUtMQTQ1ek05Y3pOeGc?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-28T16:16:54+00:00",
+    "first_alerted_at": "2026-12-28T17:59:30.575164+00:00"
   }
 }
