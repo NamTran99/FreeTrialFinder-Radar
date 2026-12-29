@@ -23371,5 +23371,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-28T16:16:54+00:00",
     "first_alerted_at": "2026-12-28T17:59:30.575164+00:00"
+  },
+  "5255142f85b7df42": {
+    "title": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+    "url": "https://news.ycombinator.com/item?id=51105481",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-29T15:54:00+00:00",
+    "first_alerted_at": "2026-12-29T16:54:20.726581+00:00"
   }
 }
