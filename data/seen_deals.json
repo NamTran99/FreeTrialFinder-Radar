@@ -23398,5 +23398,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-29T21:43:30+00:00",
     "first_alerted_at": "2026-12-29T22:31:53.384640+00:00"
+  },
+  "932b0272ccd02ae2": {
+    "title": "‘12 days of Astra’ offers $8,500 in OpenAI credits for holiday 3D tinkering - Digg",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WTERwXzZEcUk5QUI1RVRFM3U2M1NEVUJCV0VCVFlGSmZ5LXNjbGdEaFZkTkc4aHNKSTMxcXNLbnF4QQ?oc=5",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-25T19:55:38+00:00",
+    "first_alerted_at": "2026-12-30T03:09:02.220328+00:00"
   }
 }
