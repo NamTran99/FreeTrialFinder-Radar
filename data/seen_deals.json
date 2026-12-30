@@ -23407,5 +23407,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-25T19:55:38+00:00",
     "first_alerted_at": "2026-12-30T03:09:02.220328+00:00"
+  },
+  "6aa15825871d9621": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/particle-ai-particle-1\" target=\"_blank\" rel=\"noopener\">Particle AI: Particle-1 free</a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/particle-ai-particle-1\"",
+    "provider": "OpenRouter",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-30T18:19:49.974637+00:00",
+    "first_alerted_at": "2026-12-30T18:19:57.687639+00:00"
+  },
+  "30defc53ed0addc3": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning\" target=\"_blank\" rel=\"noopener\"><code>nvidia/nemotron-3.5-lightning:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/nvidia-nemotron-3-5-lightning\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-30T18:19:49.975144+00:00",
+    "first_alerted_at": "2026-12-30T18:19:58.941591+00:00"
   }
 }
