@@ -23434,5 +23434,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-31T03:48:26+00:00",
     "first_alerted_at": "2026-12-31T04:18:59.007312+00:00"
+  },
+  "8962cbf6577f6c3c": {
+    "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+    "url": "https://news.ycombinator.com/item?id=51129320",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T06:25:56+00:00",
+    "first_alerted_at": "2026-12-31T12:34:41.700419+00:00"
+  },
+  "3aa115a66ce09c46": {
+    "title": "<a href=\"https://freellm.net/models/opencode/crux-alpha-free\" target=\"_blank\" rel=\"noopener\"><code>crux-alpha-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/opencode/crux-alpha-free\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T12:34:35.810098+00:00",
+    "first_alerted_at": "2026-12-31T12:34:42.901422+00:00"
   }
 }
