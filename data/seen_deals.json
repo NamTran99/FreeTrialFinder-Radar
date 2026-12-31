@@ -23452,5 +23452,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-31T12:34:35.810098+00:00",
     "first_alerted_at": "2026-12-31T12:34:42.901422+00:00"
+  },
+  "4d2a3616c4a4e41d": {
+    "title": "Show HN: Genealogy MCP to search and retrieve 1.4B historical records",
+    "url": "https://novag3.com/",
+    "provider": "General AI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T17:48:04+00:00",
+    "first_alerted_at": "2026-12-31T20:19:21.319668+00:00"
   }
 }
