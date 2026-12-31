@@ -23425,5 +23425,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-30T18:19:49.975144+00:00",
     "first_alerted_at": "2026-12-30T18:19:58.941591+00:00"
+  },
+  "e4226e2ac44eba4a": {
+    "title": "The state of Rust LLM inference",
+    "url": "https://news.ycombinator.com/item?id=51128386",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-31T03:48:26+00:00",
+    "first_alerted_at": "2026-12-31T04:18:59.007312+00:00"
   }
 }
