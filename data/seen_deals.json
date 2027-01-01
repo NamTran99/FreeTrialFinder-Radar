@@ -23515,5 +23515,32 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2027-01-01T16:09:09+00:00",
     "first_alerted_at": "2027-01-01T16:59:41.792882+00:00"
+  },
+  "745d43d9b57a8385": {
+    "title": "Ask HN: What would you do with $1M in OpenAI API credits?",
+    "url": "https://news.ycombinator.com/item?id=51150027",
+    "provider": "OpenAI",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T18:23:28+00:00",
+    "first_alerted_at": "2027-01-01T22:35:21.907091+00:00"
+  },
+  "733e786e68d8c3d5": {
+    "title": "Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust",
+    "url": "https://github.com/0xARYA/bet365-solver",
+    "provider": "General AI",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T21:12:40+00:00",
+    "first_alerted_at": "2027-01-01T22:35:22.919303+00:00"
+  },
+  "14650b3d8434066d": {
+    "title": "Show HN: Tico – Run Autonomous Companies",
+    "url": "https://tico.dev/",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T18:01:23+00:00",
+    "first_alerted_at": "2027-01-01T22:35:23.930325+00:00"
   }
 }
