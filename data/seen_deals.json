@@ -23461,5 +23461,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2026-12-31T17:48:04+00:00",
     "first_alerted_at": "2026-12-31T20:19:21.319668+00:00"
+  },
+  "c64bcd1866c65904": {
+    "title": "40k ChatGPT credits vanished eight hours before the end of 2026",
+    "url": "https://news.ycombinator.com/item?id=51140704",
+    "provider": "OpenAI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T00:19:34+00:00",
+    "first_alerted_at": "2027-01-01T01:29:12.326940+00:00"
   }
 }
