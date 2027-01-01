@@ -23479,5 +23479,41 @@
     "confidence": "DIRECT_IDE",
     "discovered_at": "2027-01-01T05:48:28+00:00",
     "first_alerted_at": "2027-01-01T08:46:28.763764+00:00"
+  },
+  "2ff61a9f66cbb439": {
+    "title": "<a href=\"https://freellm.net/models/openrouter/particle-ai-particle-1\" target=\"_blank\" rel=\"noopener\"><code>particle-ai/particle-1:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/openrouter/particle-ai-particle-1\"",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T16:59:33.455387+00:00",
+    "first_alerted_at": "2027-01-01T16:59:38.418724+00:00"
+  },
+  "d74df181004fa7cb": {
+    "title": "OpenRouter: How It Detects Agentic API Traffic - Briefs Finance",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFZ1OFNKMHA5ckdPOUpNNHFHR3g2NWkxVWVGNlZ3SEViSVFzdWl0SDFyTWtDVGxwVmVSM0xGVEJCM2d4cDVjTUxiSld4WjFFdU5PbFUtdXczUXg2cUhrVWRNYkdDUDBRV3pHdWl2OUlRd2FwdTdXemZlejRaWm9ORGNn?oc=5",
+    "provider": "OpenRouter",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-12T08:00:00+00:00",
+    "first_alerted_at": "2027-01-01T16:59:39.526212+00:00"
+  },
+  "8dfb16d6177cfd2a": {
+    "title": "<a href=\"https://freellm.net/models/agnes-ai/agnes-3-1-flash\" target=\"_blank\" rel=\"noopener\"><code>agnes-3.1-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/agnes-ai/agnes-3-1-flash\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T16:59:33.456522+00:00",
+    "first_alerted_at": "2027-01-01T16:59:40.677717+00:00"
+  },
+  "173380098e421eae": {
+    "title": "Ask HN: Would you buy your own slop?",
+    "url": "https://news.ycombinator.com/item?id=51148198",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-01T16:09:09+00:00",
+    "first_alerted_at": "2027-01-01T16:59:41.792882+00:00"
   }
 }

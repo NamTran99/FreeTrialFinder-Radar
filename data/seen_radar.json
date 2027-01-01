@@ -1126,5 +1126,11 @@
     "source": "NodeSeek",
     "score": 85,
     "discovered_at": "2027-01-01T08:46:31.593033+00:00"
+  },
+  "https://github.com/plank-bbbl/opencode-free-to-openai": {
+    "title": "plank-bbbl/opencode-free-to-openai: 给opencode免费模型搬进OpenAI兼容格式：注册拿API Key，白嫖模型/免费模型/没钱用模型，开源",
+    "source": "GitHub Repo (⭐0)",
+    "score": 105,
+    "discovered_at": "2027-01-01T16:59:43.835144+00:00"
   }
 }
