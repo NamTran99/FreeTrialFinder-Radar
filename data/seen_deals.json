@@ -23470,5 +23470,14 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2027-01-01T00:19:34+00:00",
     "first_alerted_at": "2027-01-01T01:29:12.326940+00:00"
+  },
+  "129496dad8405ab0": {
+    "title": "Show HN: AgentHire – 119 skills your AI agent can buy per call with USDC (x402)",
+    "url": "https://agenthire.cc",
+    "provider": "Anthropic",
+    "score": 100,
+    "confidence": "DIRECT_IDE",
+    "discovered_at": "2027-01-01T05:48:28+00:00",
+    "first_alerted_at": "2027-01-01T08:46:28.763764+00:00"
   }
 }
