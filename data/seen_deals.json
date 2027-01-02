@@ -23560,5 +23560,122 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2027-01-02T06:24:27+00:00",
     "first_alerted_at": "2027-01-02T09:57:47.198270+00:00"
+  },
+  "2fb18ca6cfa3fb4d": {
+    "title": "Adaption Labs#adaption-labs Free API / Developer Tier",
+    "url": "https://adaptionlabs.ai\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.330739+00:00",
+    "first_alerted_at": "2027-01-02T16:45:32.756911+00:00"
+  },
+  "ce4b0ef941ed4040": {
+    "title": "<a href=\"https://freellm.net/models/adaption-labs/gemma-4-26b-a4b-it\" target=\"_blank\" rel=\"noopener\"><code>gemma-4-26b-a4b-it</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/adaption-labs/gemma-4-26b-a4b-it\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332481+00:00",
+    "first_alerted_at": "2027-01-02T16:45:33.849267+00:00"
+  },
+  "4b660658f1be1e42": {
+    "title": "<a href=\"https://freellm.net/models/adaption-labs/gemma-4-31b-it\" target=\"_blank\" rel=\"noopener\"><code>gemma-4-31b-it</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/adaption-labs/gemma-4-31b-it\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332501+00:00",
+    "first_alerted_at": "2027-01-02T16:45:34.943644+00:00"
+  },
+  "9b1008da985a979c": {
+    "title": "<a href=\"https://freellm.net/models/adaption-labs/glm-5-3-flash\" target=\"_blank\" rel=\"noopener\"><code>glm-5.3-flash</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/adaption-labs/glm-5-3-flash\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332520+00:00",
+    "first_alerted_at": "2027-01-02T16:45:36.012958+00:00"
+  },
+  "6e5f33fe0c1e2416": {
+    "title": "<a href=\"https://freellm.net/models/adaption-labs/glm-5-2\" target=\"_blank\" rel=\"noopener\"><code>glm-5.2</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/adaption-labs/glm-5-2\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332538+00:00",
+    "first_alerted_at": "2027-01-02T16:45:37.093811+00:00"
+  },
+  "ab5205a44db967ba": {
+    "title": "<a href=\"https://freellm.net/models/adaption-labs/qwen3-5-397b\" target=\"_blank\" rel=\"noopener\"><code>qwen3.5-397b</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/adaption-labs/qwen3-5-397b\"",
+    "provider": "General AI",
+    "score": 60,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332557+00:00",
+    "first_alerted_at": "2027-01-02T16:45:38.238739+00:00"
+  },
+  "b07279a174b6872d": {
+    "title": "Claude Pricing 2027: Plans, API Costs, Claude Code, Bedrock - Fello AI",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DbDN4X0xqeWxDUUZFU1k2cW1NcnhMZUUyaUNzR3VMYlV3Um1Pb2hLb2xMT0NTRE9kTk1YdDIwbnZ4SHZrZnBrcnBOSQ?oc=5",
+    "provider": "Anthropic",
+    "score": 45,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T09:58:13+00:00",
+    "first_alerted_at": "2027-01-02T16:45:39.350341+00:00"
+  },
+  "097f3222d49cbd09": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/prime-intellect-intellect-4\" target=\"_blank\" rel=\"noopener\"><code>prime-intellect/intellect-4:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/prime-intellect-intellect-4\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332039+00:00",
+    "first_alerted_at": "2027-01-02T16:45:40.445399+00:00"
+  },
+  "57c67c34e2d726b5": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/upstage-solar-mini-4-5-free\" target=\"_blank\" rel=\"noopener\"><code>upstage/solar-mini-4-5-free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/upstage-solar-mini-4-5-free\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332058+00:00",
+    "first_alerted_at": "2027-01-02T16:45:41.550590+00:00"
+  },
+  "0aff7bfeebdbbb93": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/recursive-flint-v1-1\" target=\"_blank\" rel=\"noopener\"><code>recursive/flint-v1.1:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/recursive-flint-v1-1\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332079+00:00",
+    "first_alerted_at": "2027-01-02T16:45:42.655209+00:00"
+  },
+  "2b1b7fdb545ce5c4": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/scaledown-toolcall\" target=\"_blank\" rel=\"noopener\"><code>scaledown/toolcall:free</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/scaledown-toolcall\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332100+00:00",
+    "first_alerted_at": "2027-01-02T16:45:43.736828+00:00"
+  },
+  "dcba0996ed907095": {
+    "title": "<a href=\"https://freellm.net/models/kilo-code/reflection-beam-contributor\" target=\"_blank\" rel=\"noopener\"><code>reflection/beam-contributor</code></a> Free API / Developer Tier",
+    "url": "https://freellm.net/models/kilo-code/reflection-beam-contributor\"",
+    "provider": "General AI",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T16:44:49.332121+00:00",
+    "first_alerted_at": "2027-01-02T16:45:44.849631+00:00"
+  },
+  "6aa87f2854165a99": {
+    "title": "DeepSeek Model Sets OpenRouter Record With 100 Trillion Weekly Tokens - Dataconomy",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR01tTW9NY0N2OVp4Q19WR0N1dVNNbzhkR0ZuNnhlVE9NbGdmNnNjc3N3S2pub3kwaGVTSXhIOElYT3JNM3UtazdNT3M3ekR4ZlBRQmVvTUI3SWREUVJETFJfUGNSclRZMjV1WUhZdVVxUnV0T3BrZ19rVV9WNG1jZ3dUVkxrYzdra3Q1TUVzcVl5VDZx?oc=5",
+    "provider": "OpenRouter",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2026-12-01T08:00:00+00:00",
+    "first_alerted_at": "2027-01-02T16:45:45.963084+00:00"
   }
 }
