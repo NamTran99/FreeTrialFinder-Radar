@@ -23542,5 +23542,23 @@
     "confidence": "POTENTIAL",
     "discovered_at": "2027-01-01T18:01:23+00:00",
     "first_alerted_at": "2027-01-01T22:35:23.930325+00:00"
+  },
+  "7eeda99e831ad735": {
+    "title": "You can't handle the reasoning Error reasoning_extraction",
+    "url": "https://news.ycombinator.com/item?id=51158277",
+    "provider": "Anthropic",
+    "score": 65,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T09:49:26+00:00",
+    "first_alerted_at": "2027-01-02T09:57:46.116267+00:00"
+  },
+  "7565dac07dd71b64": {
+    "title": "Show HN: Web Crawl Platformer Game",
+    "url": "https://news.ycombinator.com/item?id=51157008",
+    "provider": "Anthropic",
+    "score": 40,
+    "confidence": "POTENTIAL",
+    "discovered_at": "2027-01-02T06:24:27+00:00",
+    "first_alerted_at": "2027-01-02T09:57:47.198270+00:00"
   }
 }

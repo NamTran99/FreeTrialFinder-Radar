@@ -1132,5 +1132,17 @@
     "source": "GitHub Repo (⭐0)",
     "score": 105,
     "discovered_at": "2027-01-01T16:59:43.835144+00:00"
+  },
+  "https://www.nodeseek.com/post-1175517-1": {
+    "title": "[NQ] Joysol 聖何塞ISP A-TCS Small 原价15/月 现可白嫖1月",
+    "source": "NodeSeek",
+    "score": 85,
+    "discovered_at": "2027-01-02T09:57:49.477719+00:00"
+  },
+  "https://github.com/beiqi7/river2api": {
+    "title": "beiqi7/river2api: River Pilot 2API proxy (OpenAI/Anthropic/Gemini) with multi-account pool, WebUI, and Rust TLS bridge",
+    "source": "GitHub Repo (⭐0)",
+    "score": 85,
+    "discovered_at": "2027-01-02T09:57:49.478114+00:00"
   }
 }
